@@ -14,7 +14,7 @@ In dieser Challenge sollen einige Pakete genauer analysiert werden. Im Einzelnen
 
 Die für die Flags erforderlichen Informationen werden dem Frame Nummer 4 entnommen, dem ersten, der die Daten der TCP-Sitzung enthält.
 
-SOLUTION: 
+SOLUTION: Follow TCP-Stream ergibt die Anleitung für die Bildung der Flag: The flag is in the format ... Erforderliche Daten zusammensetzen --> Flag.
 
 ### 03 filters 1
 
