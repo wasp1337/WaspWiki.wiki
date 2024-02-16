@@ -77,10 +77,10 @@ SOLUTION:
 ---
 
 
-##Olimpiadi Italiane di Cybersecurity
-###Bright_sun - Misc(picture)
-###G4hetto - Network(Wireshark)
-###No_Robots_Here - Web(robots.txt)
+## Olimpiadi Italiane di Cybersecurity
+### Bright_sun - Misc(picture)
+### G4hetto - Network(Wireshark)
+### No_Robots_Here - Web(robots.txt)
 SOLUTION: 
 No robots? -> robots.txt?
 http://no-robots.challs.olicyber.it/robots.txt
