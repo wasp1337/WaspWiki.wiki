@@ -18,7 +18,7 @@
 ---
 
 # Contents
-* Olicyber Writeups
+* [Olicyber Writeups](ocit-writeups)
 * TryHackMe Writeups
 
 
