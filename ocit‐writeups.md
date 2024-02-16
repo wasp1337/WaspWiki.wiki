@@ -39,19 +39,25 @@ SOLUTION: Filter: `dns and ip.src == 192.168.100.3` --> Flag
 ---
 ### 05 filters 3
 
-Um dieses Problem zu lösen, ist ein logischer Ausdruck erforderlich, der nach Paketen mit Kommentaren filtert.
+Um diese Challenge zu lösen, ist ein logischer Ausdruck erforderlich, der nach Paketen mit Kommentaren filtert.
 
-SOLUTION: 
+SOLUTION: Filter: `frame.comment` --> Flag
 
 ---
 ### 06 filters 4
+Die Lösung dieser Challenge erfordert einen logischen Ausdruck, der nur die Pakete auswählt, die die Zeichenfolge "Pwn all the things!!!" enthalten.
 
-SOLUTION: 
+Die Flag muss dann standardmäßig wie folgt formatiert werden: flag{...}.
+
+SOLUTION: Filter: `frame contains "Pwn all the things!!!"` --> Flag
 
 ---
 ### 07 filters 5
+Diese Challenge konzentriert sich auf TCP-Konversationen (TCP Streams). Die Flag wird Zeichen für Zeichen in mehrere TCP-Pakete unterteilt, die zur selben Sitzung gehören.
 
-SOLUTION: 
+Da die pcap-Datei groß ist und auch viele verstreute ICMP-Pakete enthält, besteht die effizienteste Lösung darin, die betreffende Sitzung zu filtern und vollständig anzuzeigen.
+
+SOLUTION: follow TCP Stream --> `The flag is incoming...` --> Flag
 
 ---
 ### 08 filters 6
