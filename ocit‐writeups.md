@@ -52,7 +52,7 @@ Die Flag muss dann standardmäßig wie folgt formatiert werden: flag{...}.
 SOLUTION (by wasp1337): Filter: `frame contains "Pwn all the things!!!"` --> Flag
 
 ---
-### 07 filters 5
+### 07 stream TCP
 Diese Challenge konzentriert sich auf TCP-Konversationen (TCP Streams). Die Flag wird Zeichen für Zeichen in mehrere TCP-Pakete unterteilt, die zur selben Sitzung gehören.
 
 Da die pcap-Datei groß ist und auch viele verstreute ICMP-Pakete enthält, besteht die effizienteste Lösung darin, die betreffende Sitzung zu filtern und vollständig anzuzeigen.
@@ -60,17 +60,17 @@ Da die pcap-Datei groß ist und auch viele verstreute ICMP-Pakete enthält, best
 SOLUTION (by wasp1337): follow TCP Stream --> `The flag is incoming...` --> Flag
 
 ---
-### 08 filters 6
+### 08 Byte extraction
 
 SOLUTION: 
 
 ---
-### 09 filters 7
+### 09 TLS traffic
 
 SOLUTION: 
 
 ---
-### 10 filters 8
+### 10 Esporta oggetti
 
 SOLUTION: 
 
