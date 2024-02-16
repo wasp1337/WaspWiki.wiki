@@ -118,6 +118,7 @@ SOLUTION: by kirkokirk
 
 └─$ file /media/sf_Hacking_Challenges/training.olicyber.itchallenges_Italienische_Platform/Hidden\ Variable\ -\ Software\ Security\ \(Binaries\)/hidden_variable
 /media/sf_Hacking_Challenges/training.olicyber.itchallenges_Italienische_Platform/Hidden Variable - Software Security (Binaries)/hidden_variable: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=a49b8440fef01532ca63db6ed6a7ab59a704e8f6, for GNU/Linux 3.2.0, not stripped
+
 -->Binary x86-64
 
 -->Execute binary
@@ -131,6 +132,7 @@ Accidenti, sembra corrotta! Dove avrò lasciato l'originale?
 
 ┌──(kali㉿kali)-[~]
 └─$ xxd /media/sf_Hacking_Challenges/training.olicyber.itchallenges_Italienische_Platform/Hidden\ Variable\ -\ Software\ Security\ \(Binaries\)/hidden_variables 
+
 ……………………….
 00002f40: 0100 0000 0000 0000 f0ff ff6f 0000 0000  ...........o....
 00002f50: f204 0000 0000 0000 f9ff ff6f 0000 0000  ...........o....
