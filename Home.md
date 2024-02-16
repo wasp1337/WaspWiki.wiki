@@ -18,7 +18,7 @@
 ---
 
 # Contents
-1) [Olicyber Walkthroughs](https://github.com/wasp1337/WaspWiki.wiki.git)
+1) Olicyber Walkthroughs
 
 
 
