@@ -6,6 +6,8 @@ In dieser Challenge-Serie werden einige der Themen vorgestellt, die zur Lösung 
 
 Das Flag für diese Challenge ist im TCP-Paket nach dem Handshake zu finden.
 
+Frame 6 enthält 30B Daten --> Follow TCP-Stream --> Flag
+
 ![image](https://github.com/wasp1337/WaspWiki/assets/70689536/c092dbbc-193a-4ab6-978e-23c015e1aca3)
 
 
