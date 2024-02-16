@@ -24,7 +24,7 @@ Um die Flag für diese erste Herausforderung zu erhalten, filtern Sie einfach di
 
 Um besser zu lernen, wie man diesen Satz von Herausforderungen löst, wird empfohlen, die entsprechende Wireshark-Dokumentation über Filterung zu lesen.
 
-SOLUTION: Filter: `http` --> Frame 176, --> Flag
+SOLUTION: Filter: `http` --> Frame 176 --> Flag
 
 ### 04 filters 2
 
@@ -33,6 +33,8 @@ Die Lösung dieses Problems erfordert einen logischen Ausdruck, der nach der Que
 SOLUTION: Filter: `dns and ip.src == 192.168.100.3` --> Flag
 
 ### 05 filters 3
+
+Um dieses Problem zu lösen, ist ein logischer Ausdruck erforderlich, der nach Paketen mit Kommentaren filtert.
 
 SOLUTION: 
 
