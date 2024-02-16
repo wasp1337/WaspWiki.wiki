@@ -18,7 +18,8 @@
 ---
 
 # Contents
-* Olicyber Writeups
+[* Olicyber Writeups](https://github.com/wasp1337/WaspWiki/wiki/ocit%E2%80%90writeups)
+
 * TryHackMe Writeups
 
 
