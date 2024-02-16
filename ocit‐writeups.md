@@ -89,13 +89,26 @@ SOLUTION:
 ### No_Robots_Here - Web(robots.txt)
 SOLUTION: 
 
-->No robots? -> robots.txt?
+-->No robots? -> robots.txt?
 
 http://no-robots.challs.olicyber.it/robots.txt
 
-->Try to open .html
+-->Try to open .html
 
 http://no-robots.challs.olicyber.it//I77p0mhKjr.html
 
 ---
+### Tutte le strade portano a Roma - Crypto (Caesar) 
+SOLUTION:
+-->cixd{xsb_zxbpxo_jlofqrof_qb_pxirqxkq} Looks like Shifted /Rotated letters
+
+-->Cixd -> flag?...would be rotated +3 ?
+
+-->Try Rot brute force 1…26:
+
+-->eg. Try withc cyberchef:
+https://gchq.github.io/CyberChef/#recipe=ROT13(true,true,false,3/disabled)ROT13_Brute_Force(true,true,false,100,0,true,'')&input=Y2l4ZHt4c2JfenhicHhvX2psb2Zxcm9mX3FiX3B4aXJxeGtxfQ
+
+---
+
 
