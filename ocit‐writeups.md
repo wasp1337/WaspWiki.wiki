@@ -100,6 +100,7 @@ http://no-robots.challs.olicyber.it//I77p0mhKjr.html
 ---
 ### Tutte le strade portano a Roma - Crypto (Caesar) 
 SOLUTION: by kirkokirk
+
 -->cixd{xsb_zxbpxo_jlofqrof_qb_pxirqxkq} Looks like Shifted /Rotated letters
 
 -->Cixd -> flag?...would be rotated +3 ?
@@ -114,16 +115,20 @@ https://gchq.github.io/CyberChef/#recipe=ROT13(true,true,false,3/disabled)ROT13_
 SOLUTION: by kirkokirk
 
 ->Look for filetype
+
 └─$ file /media/sf_Hacking_Challenges/training.olicyber.itchallenges_Italienische_Platform/Hidden\ Variable\ -\ Software\ Security\ \(Binaries\)/hidden_variable
 /media/sf_Hacking_Challenges/training.olicyber.itchallenges_Italienische_Platform/Hidden Variable - Software Security (Binaries)/hidden_variable: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=a49b8440fef01532ca63db6ed6a7ab59a704e8f6, for GNU/Linux 3.2.0, not stripped
 -->Binary x86-64
+
 -->Execute binary
+
 └─$ /media/sf_Hacking_Challenges/training.olicyber.itchallenges_Italienische_Platform/Hidden\ Variable\ -\ Software\ Security\ \(Binaries\)/hidden_variable  
 La tua flag è f_ag{.ł€“ß#[
 Accidenti, sembra corrotta! Dove avrò lasciato l'originale?
                                                              
 
 ->Search hexdump
+
 ┌──(kali㉿kali)-[~]
 └─$ xxd /media/sf_Hacking_Challenges/training.olicyber.itchallenges_Italienische_Platform/Hidden\ Variable\ -\ Software\ Security\ \(Binaries\)/hidden_variables 
 ……………………….
