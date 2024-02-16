@@ -84,6 +84,7 @@ SOLUTION:
 Auf einer alten Festplatte fand ich ein Foto von einem Strandurlaub vor vielen Jahren. Ich erinnere mich noch an die Tage am Strand unter dem Sonnenschirm, im Badeanzug und mit Sonnenbrille! Ich frage mich, warum unter all den Fotos nur noch dieses eine übrig ist?
 
 SOLUTION (by wasp1337): In Photoshop öffnen und dei Helligkeit herabsetzen, bis die Flag erscheint.
+
 ---
 ### G4hetto - Network(Wireshark)
 
