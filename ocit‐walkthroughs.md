@@ -1,3 +1,0 @@
-# Olicyber Walkthroughs
-
-## Introduction
