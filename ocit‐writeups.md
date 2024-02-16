@@ -92,6 +92,11 @@ Heute Morgen habe ich eine E-Mail erhalten, die diese Nachricht enthielt, aber i
 SOLUTION (by wasp1337):
 In Cyberchef: from morsecode --> from Hex --> from binary --> from base64 --> flag
 
+---
+### Bel Paesaggio (GIF)
+Dieses Bild enthält eine geheimnisvolle Botschaft. Kannst du sie finden?
+
+SOLUTION (by wasp1337): GIF mit 8 Frames, capture mit [Online GIF-Tools](https://onlinegiftools.com/play-gif) --> Frame 4 --> Flag
 
 ---
 ### G4hetto - Network(Wireshark)
