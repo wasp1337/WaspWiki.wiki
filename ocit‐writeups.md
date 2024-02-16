@@ -8,6 +8,7 @@ Das Flag für diese Challenge ist im TCP-Paket nach dem Handshake zu finden.
 
 SOLUTION: Frame 6 enthält 30B Daten --> Follow TCP-Stream --> Flag
 
+---
 
 ### 02 details
 In dieser Challenge sollen einige Pakete genauer analysiert werden. Im Einzelnen hat die Kennzeichnung das folgende Format: flag{Source_MAC_address/data_bytes_length}
@@ -15,6 +16,8 @@ In dieser Challenge sollen einige Pakete genauer analysiert werden. Im Einzelnen
 Die für die Flags erforderlichen Informationen werden dem Frame Nummer 4 entnommen, dem ersten, der die Daten der TCP-Sitzung enthält.
 
 SOLUTION: Follow TCP-Stream ergibt die Anleitung für die Bildung der Flag: The flag is in the format ... Erforderliche Daten zusammensetzen --> Flag.
+
+---
 
 ### 03 filters 1
 
@@ -26,35 +29,46 @@ Um besser zu lernen, wie man diesen Satz von Herausforderungen löst, wird empfo
 
 SOLUTION: Filter: `http` --> Frame 176 --> Flag
 
+---
 ### 04 filters 2
 
 Die Lösung dieses Problems erfordert einen logischen Ausdruck, der nach der Quell-IP-Adresse (192.168.100.3) und dem Protokoll (DNS) filtert.
 
 SOLUTION: Filter: `dns and ip.src == 192.168.100.3` --> Flag
 
+---
 ### 05 filters 3
 
 Um dieses Problem zu lösen, ist ein logischer Ausdruck erforderlich, der nach Paketen mit Kommentaren filtert.
 
 SOLUTION: 
 
+---
 ### 06 filters 4
 
 SOLUTION: 
 
+---
 ### 07 filters 5
 
 SOLUTION: 
 
+---
 ### 08 filters 6
 
 SOLUTION: 
 
+---
 ### 09 filters 7
 
 SOLUTION: 
 
+---
 ### 10 filters 8
 
 SOLUTION: 
+
+---
+
+
 
