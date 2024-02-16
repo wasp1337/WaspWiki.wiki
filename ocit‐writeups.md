@@ -8,8 +8,6 @@ Das Flag für diese Challenge ist im TCP-Paket nach dem Handshake zu finden.
 
 Frame 6 enthält 30B Daten --> Follow TCP-Stream --> Flag
 
-![image](https://github.com/wasp1337/WaspWiki/assets/70689536/c092dbbc-193a-4ab6-978e-23c015e1aca3)
-
 
 ### 02 details
 In dieser Herausforderung werden einige Pakete aufgefordert, genauer analysiert zu werden. Im Einzelnen hat die Kennzeichnung das folgende Format: flag{Source_MAC_address/data_bytes_length}
