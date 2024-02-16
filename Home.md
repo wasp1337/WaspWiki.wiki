@@ -18,7 +18,7 @@
 ---
 
 # Contents
-1) [Olicyber Walkthroughs](ocit-walkthroughs)
+1) Olicyber Walkthroughs
 
 
 
