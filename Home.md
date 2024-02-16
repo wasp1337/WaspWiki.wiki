@@ -18,8 +18,8 @@
 ---
 
 # Contents
-* Olicyber Walkthroughs
-* TryHackMe Walkthroughs
+* Olicyber Writeups
+* TryHackMe Writeups
 
 
 
