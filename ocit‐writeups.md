@@ -117,6 +117,7 @@ SOLUTION: by kirkokirk
 ->Look for filetype
 
 └─$ file hidden_variable
+
 hidden_variable: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=a49b8440fef01532ca63db6ed6a7ab59a704e8f6, for GNU/Linux 3.2.0, not stripped
 
 -->Binary x86-64
