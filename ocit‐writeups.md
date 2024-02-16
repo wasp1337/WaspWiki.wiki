@@ -6,7 +6,7 @@ In dieser Challenge-Serie werden einige der Themen vorgestellt, die zur Lösung 
 
 Das Flag für diese Challenge ist im TCP-Paket nach dem Handshake zu finden.
 
-SOLUTION: Frame 6 enthält 30B Daten --> Follow TCP-Stream --> Flag
+SOLUTION (by wasp1337): Frame 6 enthält 30B Daten --> Follow TCP-Stream --> Flag
 
 ---
 
@@ -15,7 +15,7 @@ In dieser Challenge sollen einige Pakete genauer analysiert werden. Im Einzelnen
 
 Die für die Flags erforderlichen Informationen werden dem Frame Nummer 4 entnommen, dem ersten, der die Daten der TCP-Sitzung enthält.
 
-SOLUTION: Follow TCP-Stream ergibt die Anleitung für die Bildung der Flag: The flag is in the format ... Erforderliche Daten zusammensetzen --> Flag.
+SOLUTION (by wasp1337): Follow TCP-Stream ergibt die Anleitung für die Bildung der Flag: The flag is in the format ... Erforderliche Daten zusammensetzen --> Flag.
 
 ---
 
@@ -27,21 +27,21 @@ Um die Flag für diese erste Herausforderung zu erhalten, filtern Sie einfach di
 
 Um besser zu lernen, wie man diesen Satz von Herausforderungen löst, wird empfohlen, die entsprechende Wireshark-Dokumentation über Filterung zu lesen.
 
-SOLUTION: Filter: `http` --> Frame 176 --> Flag
+SOLUTION (by wasp1337): Filter: `http` --> Frame 176 --> Flag
 
 ---
 ### 04 filters 2
 
 Die Lösung dieses Problems erfordert einen logischen Ausdruck, der nach der Quell-IP-Adresse (192.168.100.3) und dem Protokoll (DNS) filtert.
 
-SOLUTION: Filter: `dns and ip.src == 192.168.100.3` --> Flag
+SOLUTION (by wasp1337): Filter: `dns and ip.src == 192.168.100.3` --> Flag
 
 ---
 ### 05 filters 3
 
 Um diese Challenge zu lösen, ist ein logischer Ausdruck erforderlich, der nach Paketen mit Kommentaren filtert.
 
-SOLUTION: Filter: `frame.comment` --> Flag
+SOLUTION (by wasp1337): Filter: `frame.comment` --> Flag
 
 ---
 ### 06 filters 4
@@ -49,7 +49,7 @@ Die Lösung dieser Challenge erfordert einen logischen Ausdruck, der nur die Pak
 
 Die Flag muss dann standardmäßig wie folgt formatiert werden: flag{...}.
 
-SOLUTION: Filter: `frame contains "Pwn all the things!!!"` --> Flag
+SOLUTION (by wasp1337): Filter: `frame contains "Pwn all the things!!!"` --> Flag
 
 ---
 ### 07 filters 5
@@ -57,7 +57,7 @@ Diese Challenge konzentriert sich auf TCP-Konversationen (TCP Streams). Die Flag
 
 Da die pcap-Datei groß ist und auch viele verstreute ICMP-Pakete enthält, besteht die effizienteste Lösung darin, die betreffende Sitzung zu filtern und vollständig anzuzeigen.
 
-SOLUTION: follow TCP Stream --> `The flag is incoming...` --> Flag
+SOLUTION (by wasp1337): follow TCP Stream --> `The flag is incoming...` --> Flag
 
 ---
 ### 08 filters 6
@@ -81,7 +81,9 @@ SOLUTION:
 
 ---
 ### Bright_sun - Misc(picture)
+Auf einer alten Festplatte fand ich ein Foto von einem Strandurlaub vor vielen Jahren. Ich erinnere mich noch an die Tage am Strand unter dem Sonnenschirm, im Badeanzug und mit Sonnenbrille! Ich frage mich, warum unter all den Fotos nur noch dieses eine übrig ist?
 
+SOLUTION (by wasp1337): In Photoshop öffnen und dei Helligkeit herabsetzen, bis die Flag erscheint.
 ---
 ### G4hetto - Network(Wireshark)
 
