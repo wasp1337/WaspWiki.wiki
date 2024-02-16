@@ -86,7 +86,7 @@ Auf einer alten Festplatte fand ich ein Foto von einem Strandurlaub vor vielen J
 SOLUTION (by wasp1337): In Photoshop öffnen und die Helligkeit herabsetzen, bis die Flag erscheint.
 
 ---
-## Dashed - (Misc)
+### Dashed - (Misc)
 Heute Morgen habe ich eine E-Mail erhalten, die diese Nachricht enthielt, aber ich kann nicht herausfinden, was sie bedeutet. Können Sie mir helfen, sie zu entziffern?
 
 SOLUTION (by wasp1337):
