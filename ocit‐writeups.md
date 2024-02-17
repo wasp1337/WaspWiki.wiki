@@ -205,7 +205,7 @@ Dieses Bild enthält eine geheimnisvolle Botschaft. Kannst du sie finden?
 SOLUTION (by wasp1337): GIF mit 8 Frames, capture mit [Online GIF-Tools](https://onlinegiftools.com/play-gif) --> Frame 4 --> Flag
 
 ---
-## Sniff'n'byte (Wireshark)
+### Sniff'n'byte (Wireshark)
 Oh nein! Es scheint, dass jemand unseren Server mit Spyware infiziert hat und sensible Daten ausspioniert! Schnüffeln Sie herum und finden Sie heraus, welche Informationen die Malware an die böswilligen Parteien sendet!
 
 SOLUTION (by wasp1337): follow tcp-stream --> to hex --> flag
