@@ -137,9 +137,9 @@ Um eine ganze Zahl z in Bytes umzuwandeln, kann man stattdessen die Funktion (z)
 
 Das Flag dieser Aufgabe ist in zwei Hälften unterteilt: Der erste Teil wird aus base64 dekodiert, während der zweite Teil die angegebene Zahl (in base10) in Bytes in Big Endian umwandelt.
 
-ZmxhZ3t3NDF0XzF0c19hbGxfYjE=
+`ZmxhZ3t3NDF0XzF0c19hbGxfYjE=`
 
-664813035583918006462745898431981286737635929725
+`664813035583918006462745898431981286737635929725`
 
 SOLUTION (by wasp1337): 
 In Cyberchef: 1. Teil from Base 64
@@ -149,7 +149,7 @@ import base64
 from base64 import b64decode
 print(b64decode('ZmxhZ3t3NDF0XzF0c19hbGxfYjE=='))
 ```
-2. Teil:
+2. Teil: tbd
 
 ### Crypto 4 - XOR 1
 Eine sehr einfache und wirksame Methode, eine Nachricht zu verschleiern, ist die Verwendung von xor mit einem geheimen Schlüssel. Die Definition bezieht sich auf logische Variablen (Wahr/Falsch), aber das Konzept kann schnell und natürlich auf Bit-Strings ausgedehnt werden: Das xor zwischen zwei binären Sequenzen wird so zum Bit-zu-Bit-xor.
