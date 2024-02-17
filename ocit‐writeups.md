@@ -192,10 +192,10 @@ Die Flagge hat nicht das Standardformat, also entschlüsseln Sie die Nachricht u
 
 SOLUTION (by kirkokirk):
 
-->Bacon (Speck)-> Bacon Decode?: 
+->Bacon (Speck)-> Bacon Decode?:<br>
 https://de.wikipedia.org/wiki/Bacon-Chiffre
 
-->With Cyberchef: 
+->With Cyberchef:<br>
 https://gchq.github.io/CyberChef/#recipe=Bacon_Cipher_Decode('Complete','A/B',false)&input=QUFBQUJBQUFBQUFBQUJBQUJCQkFBQkJBQkFCQUFBQkFBQkFCQUFCQUFCQkJBQkFBQkJBQUFBQUJBQUJBQkFBQkJCQkFBQSA
 
 ---------------------
