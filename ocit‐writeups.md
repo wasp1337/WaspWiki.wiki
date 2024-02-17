@@ -123,7 +123,7 @@ SOLUTION (by kirkokirk):
 
 -->Try Rot brute force 1…26:
 
--->eg. Try withc cyberchef:
+-->eg. Try with cyberchef:
 https://gchq.github.io/CyberChef/#recipe=ROT13(true,true,false,3/disabled)ROT13_Brute_Force(true,true,false,100,0,true,'')&input=Y2l4ZHt4c2JfenhicHhvX2psb2Zxcm9mX3FiX3B4aXJxeGtxfQ
 
 ---
