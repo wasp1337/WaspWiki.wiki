@@ -211,11 +211,10 @@ SOLUTION (by kirkokirk):
 ----
 ### Crypting on structure - Crypto (Bacon) 
 
-`Entschlüsseln Sie mich!
-AAAABAAAAAAAABAABBBAABBABABAAABAABAABAABAABBBAABBAAAAABAABAABAABBBBAAA
-Die Flagge hat nicht das Standardformat, also entschlüsseln Sie die Nachricht und fügen Sie sie anstelle von Punkten ein: flag{...}
+Entschlüsseln Sie mich!<br>
+AAAABAAAAAAAABAABBBAABBABABAAABAABAABAABAABBBAABBAAAAABAABAABAABBBBAAA<br>
+Die Flagge hat nicht das Standardformat, also entschlüsseln Sie die Nachricht und fügen Sie sie anstelle von Punkten ein: flag{...}<br>
 HINT: Bacon tastes good ....
-`
 
 SOLUTION (by kirkokirk):
 
