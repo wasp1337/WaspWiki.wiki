@@ -250,8 +250,22 @@ Können Sie dem Stream folgen?
 SOLUTION (by wasp1337): follow tcp stream --> stream 10 --> flag
 
 ---
+### Useless (Wireshark)
+Ich habe diese Datei von einem sehr wichtigen Server gestohlen, aber ich kann in diesen Paketen nichts Nützliches finden, ihre Sicherheit ist undurchdringlich. Die Pakete sind alle verschlüsselt oder unbrauchbar, besser woanders suchen.
+
+SOLUTION:
+
+---
+### Poca Cola (Wireshark)
+Ich habe mich drei Tage lang unter einem Tisch im Poca Cola-Hauptquartier versteckt, ich habe ihre gesamte Kommunikation zurückverfolgt! Bitte finde das Geheimrezept, damit ich hier rauskomme...
+
+SOLUTION (by wasp1337): Filter: http.request.method==POST --> Frame 18626 enthält ricetta.txt.zip --> password protected -->  john:
+```.\zip2john.exe .ricetta.txt.zip > ricetta.txt
+.\john.exe .\ricetta.txt```
+
+---
 ## Web Security
-### No_Robots_Here - Web(robots.txt)
+### No_Robots_Here - Web (robots.txt)
 SOLUTION (by kirkokirk):
 
 -->No robots? -> robots.txt?
