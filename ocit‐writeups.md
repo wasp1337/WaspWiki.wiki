@@ -143,7 +143,7 @@ ZmxhZ3t3NDF0XzF0c19hbGxfYjE=
 
 SOLUTION (by wasp1337): 
 In Cyberchef: 1. Teil from Base 64
- flag{w41t_1ts_all_b1
+2. Teil:
 
 ### Crypto 4 - XOR 1
 Eine sehr einfache und wirksame Methode, eine Nachricht zu verschleiern, ist die Verwendung von xor mit einem geheimen Schlüssel. Die Definition bezieht sich auf logische Variablen (Wahr/Falsch), aber das Konzept kann schnell und natürlich auf Bit-Strings ausgedehnt werden: Das xor zwischen zwei binären Sequenzen wird so zum Bit-zu-Bit-xor.
