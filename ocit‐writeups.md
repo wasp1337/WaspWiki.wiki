@@ -282,15 +282,15 @@ SOLUTION (by wasp1337): Filter: http.request.method==POST --> Frame 18626 enthä
 Nach dem spektakulären Erfolg von NumberWang gibt es nun eine neue Ausgabe des beliebten Spiels für Menschen zwischen 25 und 25einhalb Jahren: WordWang! Werden Sie WordWang bekommen können?
 
 Sie können sich mit dem Fernservice verbinden mit:
-
 `ncat wordwang.challs.olicyber.it 10601`
 
 SOLUTION (by wasp1337):
+Follow TCP stream --> Anleitung -->
 ```
 ncat wordwang.challs.olicyber.it 10601
 Welcome to Wordwang! The show where the words are wanged!
 hole
-?HOLE!
+[...]
 That's wordwang! Here's the flag:
 ```
 -->flag
