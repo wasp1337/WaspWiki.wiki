@@ -145,6 +145,29 @@ SOLUTION (by wasp1337):
 In Cyberchef: 1. Teil from Base 64
  flag{w41t_1ts_all_b1
 
+### Crypto 4 - XOR 1
+Eine sehr einfache und wirksame Methode, eine Nachricht zu verschleiern, ist die Verwendung von xor mit einem geheimen Schlüssel. Die Definition bezieht sich auf logische Variablen (Wahr/Falsch), aber das Konzept kann schnell und natürlich auf Bit-Strings ausgedehnt werden: Das xor zwischen zwei binären Sequenzen wird so zum Bit-zu-Bit-xor.
+
+Zum Beispiel: 00110000 xor 01100001 → 01010001.
+
+In Python wird das Xor zwischen zwei Ganzzahlen durch den Operator ^ gebildet. Um zwei Zeichenketten zu xorieren, müssen Sie sie zunächst in Bytes umwandeln und dann die Operation byteweise durchführen.
+
+Eine Funktion in Python, die das Xor zwischen zwei Bytes durchführt, kann sein:
+
+def xor(a, b):
+    return bytes([x^y for x,y in zip(a,b)])
+
+Um das Flag für diese Aufgabe zu erhalten, xorieren Sie diese beiden Nachrichten: Achten Sie auf die korrekte Dekodierung von Hexadezimal in Bytes!
+
+m1 = 158bbd7ca876c60530ee0e0bb2de20ef8af95bc60bdf 
+m2 = 73e7dc1bd30ef6576f883e79edaa48dcd58e6aa82aa2
+
+m1 = 15 8b bd 7c a8 76 c6 05 30 ee 0e 0b b2 de 20 ef 8a f9 5b c6 0b df --> bin
+m2 = 73 e7 dc 1b d3 0e f6 57 6f 88 3e 79 ed aa 48 dc d5 8e 6a a8 2a a2 --> bin
+--> byteweise m1 XOR m2 --> bin to ASCII --> Flag
+
+
+
 
 ---
 ## Olimpiadi Italiane di Cybersecurity
