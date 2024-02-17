@@ -143,6 +143,12 @@ ZmxhZ3t3NDF0XzF0c19hbGxfYjE=
 
 SOLUTION (by wasp1337): 
 In Cyberchef: 1. Teil from Base 64
+oder python idle:
+```
+import base64
+from base64 import b64decode
+print(b64decode('ZmxhZ3t3NDF0XzF0c19hbGxfYjE=='))
+```
 2. Teil:
 
 ### Crypto 4 - XOR 1
