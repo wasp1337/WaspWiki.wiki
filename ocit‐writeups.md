@@ -292,6 +292,24 @@ SOLUTION (by kirkokirk):
 
 -->Headache -> something in header?-> look at header in inspect modus of Browser-> we find a flag field with flag
 
+---
+### Just a reminder- Web (javascript, AES)<br>
+Ich habe auf einer unbenannten Website ein Anmeldeformular gefunden, habe aber keine Ahnung, wie die Anmeldeinformationen lauten ...
+Würden Sie versuchen, sich für mich einzuloggen?<br>
+Website: http://just-a-reminder.challs.olicyber.it<br>
+
+SOLUTION (by kirkokirk):<br>
+-->Inspector Mode in Firefox and make login attempt<br>
+-->Look at default.js code (that is executed at login)<br>
+![image](https://github.com/wasp1337/WaspWiki/assets/152408442/ed2aa750-5f22-455c-b49d-84a689816087)
+
+-->Evaluate js- code in Interpreter: <br>
+```
+AES_decrypt('U2FsdGVkX1/JEKDXgPl2RqtEgj0LMdp8/Q1FQelH7whIP49sq+WvNOeNjjXwmdrl', s3cr37)
+"v3ry_l337_p455w0rd_!"
+```
+-->Login with user admin and password to get flag
+
 ## Crypto
 ### Tutte le strade portano a Roma - Crypto (Caesar) 
 SOLUTION (by kirkokirk):
