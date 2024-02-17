@@ -192,7 +192,7 @@ Die Flagge hat nicht das Standardformat, also entschlüsseln Sie die Nachricht u
 
 SOLUTION (by kirkokirk):
 
-->Bacon (Speck)-> Bacon Decode?
+->Bacon (Speck)-> Bacon Decode?:
 https://de.wikipedia.org/wiki/Bacon-Chiffre
 
 
