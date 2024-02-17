@@ -241,7 +241,10 @@ Können Sie die Flag zwischen all diesen Paketen rekonstruieren?
 SOLUTION (by wasp1337): follow udp stream --> stream 1 --> flag
 
 ---
-### G4hetto - Network(Wireshark)
+### G4tto (Wireshark)
+Kannst du die Katze finden?
+
+SOLUTION (by wasp1337): Datei --> Objekt exportieren --> http --> Frame 325 Gatto.jpeg --> flag
 
 ---
 ### easy stream Network(Wireshark)
