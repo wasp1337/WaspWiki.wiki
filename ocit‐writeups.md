@@ -260,8 +260,11 @@ SOLUTION:
 Ich habe mich drei Tage lang unter einem Tisch im Poca Cola-Hauptquartier versteckt, ich habe ihre gesamte Kommunikation zurückverfolgt! Bitte finde das Geheimrezept, damit ich hier rauskomme...
 
 SOLUTION (by wasp1337): Filter: http.request.method==POST --> Frame 18626 enthält ricetta.txt.zip --> password protected -->  john:
-```.\zip2john.exe .ricetta.txt.zip > ricetta.txt
-.\john.exe .\ricetta.txt```
+
+```
+.\zip2john.exe .ricetta.txt.zip > ricetta.txt
+.\john.exe .\ricetta.txt
+```
 
 ---
 ## Web Security
