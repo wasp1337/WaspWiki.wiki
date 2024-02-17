@@ -1,5 +1,13 @@
-# Olicyber Writeups
-## Introduction - Network Security (Wireshark)
+```
+  ___  _ _            _                __        __    _ _                       
+ / _ \| (_) ___ _   _| |__   ___ _ __  \ \      / / __(_) |_ ___ _   _ _ __  ___ 
+| | | | | |/ __| | | | '_ \ / _ \ '__|  \ \ /\ / / '__| | __/ _ \ | | | '_ \/ __|
+| |_| | | | (__| |_| | |_) |  __/ |      \ V  V /| |  | | ||  __/ |_| | |_) \__ \
+ \___/|_|_|\___|\__, |_.__/ \___|_|       \_/\_/ |_|  |_|\__\___|\__,_| .__/|___/
+                |___/                                                 |_|        
+```
+# Introduction 
+## Network Security (Wireshark)
 
 ### 01 pcap
 In dieser Challenge-Serie werden einige der Themen vorgestellt, die zur Lösung von Netzwerksicherheitsproblemen erforderlich sind. Um diese Aufgabe zu lösen, ist es notwendig zu verstehen, was eine pcap-Datei ist und wie man sie analysiert. Unter den verschiedenen Möglichkeiten, pcap-Dateien zu analysieren, ist Wireshark eine sehr empfehlenswerte Software mit einer grafischen Oberfläche. Um Wireshark auf Linux zu installieren, installieren Sie einfach das Paket aus den Standard-Repositories (z. B. sudo apt install wireshark). Windows- und macOS-Versionen sind ebenfalls verfügbar.
@@ -76,7 +84,7 @@ SOLUTION:
 
 ---
 
-## Introduction - Cryptography
+## Cryptography
 ### Crypto 1 - Encoding
 crypto1
 
@@ -183,7 +191,10 @@ Das Flag ist 'flag{' + Klartext + '}'.
 SOLUTION: 
 
 ---
-## Olimpiadi Italiane di Cybersecurity
+---
+
+# Olimpiadi Italiane di Cybersecurity
+## Misc
 
 ---
 ### Bright_sun - Misc(picture)
@@ -205,6 +216,8 @@ Dieses Bild enthält eine geheimnisvolle Botschaft. Kannst du sie finden?
 SOLUTION (by wasp1337): GIF mit 8 Frames, capture mit [Online GIF-Tools](https://onlinegiftools.com/play-gif) --> Frame 4 --> Flag
 
 ---
+
+## Network Security
 ### Sniff'n'byte Network(Wireshark)
 Oh nein! Es scheint, dass jemand unseren Server mit Spyware infiziert hat und sensible Daten ausspioniert! Schnüffeln Sie herum und finden Sie heraus, welche Informationen die Malware an die böswilligen Parteien sendet!
 
@@ -226,6 +239,7 @@ Können Sie dem Stream folgen?
 SOLUTION (by wasp1337): follow tcp stream --> stream 10 --> flag
 
 ---
+## Web Security
 ### No_Robots_Here - Web(robots.txt)
 SOLUTION (by kirkokirk):
 
@@ -238,6 +252,16 @@ http://no-robots.challs.olicyber.it/robots.txt
 http://no-robots.challs.olicyber.it//I77p0mhKjr.html
 
 ---
+### Headache - Web (Get-Header) 
+
+Wenn wir eine Webseite laden, kommunizieren wir mit einem Server, aber was antwortet er uns?
+http://headache.challs.olicyber.it/
+
+SOLUTION (by kirkokirk):
+
+-->Headache -> something in header?-> look at header in inspect modus of Browser-> we find a flag field with flag
+
+## Crypto
 ### Tutte le strade portano a Roma - Crypto (Caesar) 
 SOLUTION (by kirkokirk):
 
@@ -251,6 +275,25 @@ SOLUTION (by kirkokirk):
 https://gchq.github.io/CyberChef/#recipe=ROT13(true,true,false,3/disabled)ROT13_Brute_Force(true,true,false,100,0,true,'')&input=Y2l4ZHt4c2JfenhicHhvX2psb2Zxcm9mX3FiX3B4aXJxeGtxfQ
 
 ---
+
+### Crypting on structure - Crypto (Bacon) 
+
+Entschlüsseln Sie mich!<br>
+AAAABAAAAAAAABAABBBAABBABABAAABAABAABAABAABBBAABBAAAAABAABAABAABBBBAAA<br>
+Die Flagge hat nicht das Standardformat, also entschlüsseln Sie die Nachricht und fügen Sie sie anstelle von Punkten ein: flag{...}<br>
+HINT: Bacon tastes good ....
+
+SOLUTION (by kirkokirk):
+
+->Bacon (Speck)-> Bacon Decode?:<br>
+https://de.wikipedia.org/wiki/Bacon-Chiffre
+
+->With Cyberchef:<br>
+https://gchq.github.io/CyberChef/#recipe=Bacon_Cipher_Decode('Complete','A/B',false)&input=QUFBQUJBQUFBQUFBQUJBQUJCQkFBQkJBQkFCQUFBQkFBQkFCQUFCQUFCQkJBQkFBQkJBQUFBQUJBQUJBQkFBQkJCQkFBQSA
+
+---------------------
+
+## Software Security
 ### Hidden Variable - Software Security (Binaries)
 SOLUTION (by kirkokirk):
 
@@ -296,30 +339,6 @@ Accidenti, sembra corrotta! Dove avrò lasciato l'originale?
 
 ......................
 
----
-### Headache - Web (Get-Header) 
-
-Wenn wir eine Webseite laden, kommunizieren wir mit einem Server, aber was antwortet er uns?
-http://headache.challs.olicyber.it/
-
-SOLUTION (by kirkokirk):
-
--->Headache -> something in header?-> look at header in inspect modus of Browser-> we find a flag field with flag
 
 ----
-### Crypting on structure - Crypto (Bacon) 
 
-Entschlüsseln Sie mich!<br>
-AAAABAAAAAAAABAABBBAABBABABAAABAABAABAABAABBBAABBAAAAABAABAABAABBBBAAA<br>
-Die Flagge hat nicht das Standardformat, also entschlüsseln Sie die Nachricht und fügen Sie sie anstelle von Punkten ein: flag{...}<br>
-HINT: Bacon tastes good ....
-
-SOLUTION (by kirkokirk):
-
-->Bacon (Speck)-> Bacon Decode?:<br>
-https://de.wikipedia.org/wiki/Bacon-Chiffre
-
-->With Cyberchef:<br>
-https://gchq.github.io/CyberChef/#recipe=Bacon_Cipher_Decode('Complete','A/B',false)&input=QUFBQUJBQUFBQUFBQUJBQUJCQkFBQkJBQkFCQUFBQkFBQkFCQUFCQUFCQkJBQkFBQkJBQUFBQUJBQUJBQkFBQkJCQkFBQSA
-
----------------------
