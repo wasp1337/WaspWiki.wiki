@@ -183,3 +183,22 @@ SOLUTION (by kirkokirk):
 -->Headache -> something in header?-> look at header in inspect modus of Browser-> we find a flag field with flag
 
 ----
+### Headache - Web (Get-Header) 
+
+`Entschlüsseln Sie mich!
+AAAABAAAAAAAABAABBBAABBABABAAABAABAABAABAABBBAABBAAAAABAABAABAABBBBAAA
+Die Flagge hat nicht das Standardformat, also entschlüsseln Sie die Nachricht und fügen Sie sie anstelle von Punkten ein: flag{...}
+`
+
+SOLUTION (by kirkokirk):
+
+`->Bacon (Speck)-> Bacon Decode?
+https://de.wikipedia.org/wiki/Bacon-Chiffre
+`
+
+`->With Cyberchef:
+https://gchq.github.io/CyberChef/#recipe=Bacon_Cipher_Decode('Complete','A/B',false)&input=QUFBQUJBQUFBQUFBQUJBQUJCQkFBQkJBQkFCQUFBQkFBQkFCQUFCQUFCQkJBQkFBQkJBQUFBQUJBQUJBQkFBQkJCQkFBQSA
+`
+---------------------
+
+
