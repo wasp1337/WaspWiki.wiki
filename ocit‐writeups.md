@@ -227,6 +227,12 @@ Dieses Bild enthält eine geheimnisvolle Botschaft. Kannst du sie finden?
 SOLUTION (by wasp1337): GIF mit 8 Frames, capture mit [Online GIF-Tools](https://onlinegiftools.com/play-gif) --> Frame 4 --> Flag
 
 ---
+### Byte-flag (image)
+Ich habe die Flagge im Bild verloren, können Sie sie finden?
+
+SOLUTION (by wasp1337): Bild in Cyberchef, ohne Recipy --> Ende der Codeansicht --> Flag
+
+---
 
 ## Network Security
 ### Sniff'n'byte (Wireshark)
