@@ -80,15 +80,7 @@ SOLUTION:
 ### Crypto 1 - Encoding
 crypto1
 
-In dieser Challenge-Serie werden wir einige der Grundlagen vorstellen, die zur Lösung kryptografischer Probleme erforderlich sind.
-
-Zunächst einmal ist es gut, das Konzept der Kodierung zu verstehen.
-
-Eine Kodierung ist ein System von Signalen oder Symbolen, die üblicherweise zur Darstellung von Informationen verwendet werden.
-
-Grundsätzlich wird jede Information in einem Computer durch Folgen von 0 und 1 (Bits) dargestellt.
-
-Diese sind jedoch recht unhandlich, so dass ihnen in der Regel eine weitere Kodierung überlagert wird, wenn dies sinnvoll ist.
+In dieser Challenge-Serie werden wir einige der Grundlagen vorstellen, die zur Lösung kryptografischer Probleme erforderlich sind. Zunächst einmal ist es gut, das Konzept der Kodierung zu verstehen. Eine Kodierung ist ein System von Signalen oder Symbolen, die üblicherweise zur Darstellung von Informationen verwendet werden. Grundsätzlich wird jede Information in einem Computer durch Folgen von 0 und 1 (Bits) dargestellt. Diese sind jedoch recht unhandlich, so dass ihnen in der Regel eine weitere Kodierung überlagert wird, wenn dies sinnvoll ist.
 
 ASCII zum Beispiel ist ein Standardcode, der es ermöglicht, Text (und einige andere Steuerzeichen) durch Sequenzen von 7 Bits (bzw. ganze Zahlen von 0 bis 127) darzustellen.
 
@@ -101,6 +93,58 @@ Das Flag für diese Aufgabe erhält man, indem man diese Zahlen in die entsprech
 SOLUTION (by wasp1337):
 In Cyberchef: 
 Leerzeichen und [] entfernen --> From Charcode, Delimiter Comma, Base 10 --> Flag
+
+---
+### Crypto 2 - Encoding 2
+Konventionell werden Bitsequenzen in Bytes unterteilt, d. h. in benachbarte Teilsequenzen von jeweils 8 Bits.
+
+Die hexadezimale Kodierung (oder Basis 16) ermöglicht eine sehr bequeme Darstellung.
+
+Ein Byte wird in zwei benachbarte Sequenzen von je vier Bits unterteilt: Diese können, binär gelesen, als zwei ganze Zahlen von 0 bis 15 verstanden werden, die dann durch die Zeichen "0", "1", ..., "9", "a", "b", ..., "f" dargestellt werden.
+
+Beispiel: 01101110 → 0110, 1110 → 6, 14 → '6', 'e' → '6e'.
+
+Jedes Byte wird also in eine Folge von zwei Zeichen umgewandelt.
+
+In Python werden Bytesequenzen mit Hilfe der Klasse bytes verarbeitet. Die Methode .hex() wird verwendet, um die entsprechende hexadezimale Zeichenfolge zu erhalten, während die Funktion bytes.fromhex(s) das Bytes-Objekt zurückgibt, das der hexadezimalen Zeichenfolge s entspricht.
+
+Um das Flag zu erhalten, wird die folgende Zeichenkette in die entsprechende Bytefolge umgewandelt.
+
+666c61677b68337834646563696d616c5f63346e5f62335f41424144424142457d
+
+SOLUTION (by wasp1337): 
+In Cyberchef: From HEX, Delimiter none --> Flag
+
+---
+
+### Crypto 3 - Encoding 3
+In der Kryptographie hat man es oft mit ganzen Zahlen zu tun. Diese werden in der Regel mit verschiedenen Kodierungen der entsprechenden Bitfolgen übertragen.
+
+In der Regel wird jedoch die Darstellung zur Basis 10 vermieden und aus Gründen der Kompaktheit ein breiteres Alphabet von Zeichen bevorzugt.
+
+Mögliche Alternativen sind die Hexadezimaldarstellung (wie in der vorherigen Herausforderung) oder die Basis 64.
+
+Ein Beispiel für ein Snippet in Python, das eine Zeichenkette zur Basis 64 dekodiert:
+
+#!/usr/bin/env python3
+from base64 import b64decode
+s = 'aGVubG8gOik='
+print(b64decode(s))
+
+Um ein Byte-Objekt in ein int-Objekt umzuwandeln, kann in Python die Funktion int.from_bytes(b, endianness) verwendet werden, wobei b unser Byte-Objekt ist und endianness entweder eine "große" oder "kleine" Zeichenkette ist, die die Reihenfolge angibt, in der die Bytes von b gelesen werden sollen: von links nach rechts bzw. umgekehrt.
+
+Um eine ganze Zahl z in Bytes umzuwandeln, kann man stattdessen die Funktion (z).to_bytes(n, endianness) verwenden: n gibt die Anzahl der Bytes an, die für die Umwandlung verwendet werden sollen, und zwar in der durch endianness vorgegebenen Reihenfolge.
+
+Das Flag dieser Aufgabe ist in zwei Hälften unterteilt: Der erste Teil wird aus base64 dekodiert, während der zweite Teil die angegebene Zahl (in base10) in Bytes in Big Endian umwandelt.
+
+ZmxhZ3t3NDF0XzF0c19hbGxfYjE=
+
+664813035583918006462745898431981286737635929725
+
+SOLUTION (by wasp1337): 
+In Cyberchef: 1. Teil from Base 64
+ flag{w41t_1ts_all_b1
+
 
 ---
 ## Olimpiadi Italiane di Cybersecurity
