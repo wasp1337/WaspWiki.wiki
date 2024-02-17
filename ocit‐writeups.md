@@ -209,11 +209,12 @@ SOLUTION (by kirkokirk):
 -->Headache -> something in header?-> look at header in inspect modus of Browser-> we find a flag field with flag
 
 ----
-### Headache - Web (Get-Header) 
+### Crypting on structure - Crypto (Bacon) 
 
 `Entschlüsseln Sie mich!
 AAAABAAAAAAAABAABBBAABBABABAAABAABAABAABAABBBAABBAAAAABAABAABAABBBBAAA
 Die Flagge hat nicht das Standardformat, also entschlüsseln Sie die Nachricht und fügen Sie sie anstelle von Punkten ein: flag{...}
+HINT: Bacon tastes good ....
 `
 
 SOLUTION (by kirkokirk):
