@@ -76,6 +76,32 @@ SOLUTION:
 
 ---
 
+## Introduction - Cryptography
+### Crypto 1 - Encoding
+crypto1
+
+In dieser Challenge-Serie werden wir einige der Grundlagen vorstellen, die zur Lösung kryptografischer Probleme erforderlich sind.
+
+Zunächst einmal ist es gut, das Konzept der Kodierung zu verstehen.
+
+Eine Kodierung ist ein System von Signalen oder Symbolen, die üblicherweise zur Darstellung von Informationen verwendet werden.
+
+Grundsätzlich wird jede Information in einem Computer durch Folgen von 0 und 1 (Bits) dargestellt.
+
+Diese sind jedoch recht unhandlich, so dass ihnen in der Regel eine weitere Kodierung überlagert wird, wenn dies sinnvoll ist.
+
+ASCII zum Beispiel ist ein Standardcode, der es ermöglicht, Text (und einige andere Steuerzeichen) durch Sequenzen von 7 Bits (bzw. ganze Zahlen von 0 bis 127) darzustellen.
+
+In Python führt die Funktion chr() die Umwandlung von Zahlen in Zeichen durch (die Funktion ord() macht das Gegenteil); ansonsten können Sie sich mit Online-Tools wie CyberChef behelfen.
+
+Das Flag für diese Aufgabe erhält man, indem man diese Zahlen in die entsprechenden ASCII-Zeichen umwandelt (dekodiert).
+
+[102, 108, 97, 103, 123, 117, 103, 104, 95, 78, 117, 109, 66, 51, 114, 53, 95, 52, 49, 114, 51, 52, 100, 121, 125]
+
+SOLUTION (by wasp1337):
+In Cyberchef: 
+Leerzeichen und [] entfernen --> From Charcode, Delimiter Comma, Base 10 --> Flag
+
 ---
 ## Olimpiadi Italiane di Cybersecurity
 
