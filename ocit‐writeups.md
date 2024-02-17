@@ -213,10 +213,17 @@ SOLUTION (by wasp1337): follow tcp-stream --> to hex --> flag
 ---
 ### Protocollo datagramma utente Network(Wireshark)
 Können Sie die Flag zwischen all diesen Paketen rekonstruieren?
-follow udp stream --> stream1 --> flag
+
+SOLUTION (by wasp1337): follow udp stream --> stream 1 --> flag
 
 ---
 ### G4hetto - Network(Wireshark)
+
+---
+### easy stream Network(Wireshark)
+Können Sie dem Stream folgen?
+
+SOLUTION (by wasp1337): follow tcp stream --> stream 10 --> flag
 
 ---
 ### No_Robots_Here - Web(robots.txt)
