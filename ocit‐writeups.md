@@ -229,13 +229,13 @@ SOLUTION (by wasp1337): GIF mit 8 Frames, capture mit [Online GIF-Tools](https:/
 ---
 
 ## Network Security
-### Sniff'n'byte Network(Wireshark)
+### Sniff'n'byte (Wireshark)
 Oh nein! Es scheint, dass jemand unseren Server mit Spyware infiziert hat und sensible Daten ausspioniert! Schnüffeln Sie herum und finden Sie heraus, welche Informationen die Malware an die böswilligen Parteien sendet!
 
 SOLUTION (by wasp1337): follow tcp-stream --> to hex --> flag
 
 ---
-### Protocollo datagramma utente Network(Wireshark)
+### Protocollo datagramma utente (Wireshark)
 Können Sie die Flag zwischen all diesen Paketen rekonstruieren?
 
 SOLUTION (by wasp1337): follow udp stream --> stream 1 --> flag
@@ -247,7 +247,7 @@ Kannst du die Katze finden?
 SOLUTION (by wasp1337): Datei --> Objekt exportieren --> http --> Frame 325 Gatto.jpeg --> flag
 
 ---
-### easy stream Network(Wireshark)
+### easy stream (Wireshark)
 Können Sie dem Stream folgen?
 
 SOLUTION (by wasp1337): follow tcp stream --> stream 10 --> flag
@@ -268,6 +268,33 @@ SOLUTION (by wasp1337): Filter: http.request.method==POST --> Frame 18626 enthä
 .\zip2john.exe .ricetta.txt.zip > ricetta.txt
 .\john.exe .\ricetta.txt
 ```
+
+--> tbd
+
+---
+### Wordwang
+Nach dem spektakulären Erfolg von NumberWang gibt es nun eine neue Ausgabe des beliebten Spiels für Menschen zwischen 25 und 25einhalb Jahren: WordWang! Werden Sie WordWang bekommen können?
+
+Sie können sich mit dem Fernservice verbinden mit:
+
+`ncat wordwang.challs.olicyber.it 10601`
+
+SOLUTION (by wasp1337):
+```
+ncat wordwang.challs.olicyber.it 10601
+Welcome to Wordwang! The show where the words are wanged!
+hole
+?HOLE!
+That's wordwang! Here's the flag:
+```
+-->flag
+
+---
+
+### Sicurezza (Wireshark)
+Bitte helfen Sie uns, den Inhalt der Webseiten aus diesem Traffic Log zu finden. Es gibt eine zusätzliche Datei, die Ihnen helfen kann: ....
+
+SOLUTION:
 
 ---
 ## Web Security
