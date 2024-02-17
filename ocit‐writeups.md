@@ -103,7 +103,7 @@ SOLUTION (by wasp1337): GIF mit 8 Frames, capture mit [Online GIF-Tools](https:/
 
 ---
 ### No_Robots_Here - Web(robots.txt)
-SOLUTION: by kirkokirk
+SOLUTION (by kirkokirk):
 
 -->No robots? -> robots.txt?
 
@@ -115,7 +115,7 @@ http://no-robots.challs.olicyber.it//I77p0mhKjr.html
 
 ---
 ### Tutte le strade portano a Roma - Crypto (Caesar) 
-SOLUTION: by kirkokirk
+SOLUTION (by kirkokirk):
 
 -->cixd{xsb_zxbpxo_jlofqrof_qb_pxirqxkq} Looks like Shifted /Rotated letters
 
@@ -128,7 +128,7 @@ https://gchq.github.io/CyberChef/#recipe=ROT13(true,true,false,3/disabled)ROT13_
 
 ---
 ### Hidden Variable - Software Security (Binaries)
-SOLUTION: by kirkokirk
+SOLUTION (by kirkokirk):
 
 ->Look for filetype
 
@@ -173,3 +173,12 @@ Accidenti, sembra corrotta! Dove avrò lasciato l'originale?
 ......................
 
 ---
+### Headache - Web (Get-Header) 
+
+Wenn wir eine Webseite laden, kommunizieren wir mit einem Server, aber was antwortet er uns?
+
+SOLUTION (by kirkokirk):
+
+-->Headache -> something in header?-> look at header in inspect modus of Browser-> we find a flag field with flag
+
+----
