@@ -211,7 +211,7 @@ SOLUTION:
 ## Misc
 
 ---
-### Bright_sun - Misc(picture)
+### Bright_sun - (image)
 Auf einer alten Festplatte fand ich ein Foto von einem Strandurlaub vor vielen Jahren. Ich erinnere mich noch an die Tage am Strand unter dem Sonnenschirm, im Badeanzug und mit Sonnenbrille! Ich frage mich, warum unter all den Fotos nur noch dieses eine übrig ist?
 
 SOLUTION (by wasp1337): In Photoshop öffnen und die Helligkeit herabsetzen, bis die Flag erscheint.
@@ -224,7 +224,7 @@ SOLUTION (by wasp1337):
 In Cyberchef: from morsecode --> from Hex --> from binary --> from base64 --> flag
 
 ---
-### Bel Paesaggio Misc(GIF)
+### Bel Paesaggio (GIF)
 Dieses Bild enthält eine geheimnisvolle Botschaft. Kannst du sie finden?
 
 SOLUTION (by wasp1337): GIF mit 8 Frames, capture mit [Online GIF-Tools](https://onlinegiftools.com/play-gif) --> Frame 4 --> Flag
