@@ -69,8 +69,11 @@ SOLUTION (by wasp1337): follow TCP Stream --> `The flag is incoming...` --> Flag
 
 ---
 ### 08 Byte extraction
+Diese Challenge konzentriert sich auf die Analyse und Extraktion der Bytes eines bestimmten Pakets. In dieser Capture-Datei gibt es einen kurzen Austausch von TCP-Paketen, insbesondere der Frame mit Daten, die von IP 192.168.100.1 an 192.168.100.2 gesendet werden, ist für uns von Interesse.
 
-SOLUTION: 
+Um die Flag zu erhalten, müssen die Bytes dieses Pakets extrahiert und sein Inhalt analysiert werden. Weitere Informationen hierzu finden Sie in der entsprechenden Dokumentation.
+
+SOLUTION (by wasp1337): frame 6 data --> Paketbytes anzeigen, komprimiert, als Hexdump --> Flag
 
 ---
 ### 09 TLS traffic
