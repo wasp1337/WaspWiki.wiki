@@ -16,7 +16,10 @@ In dieser Challenge-Serie werden einige der Themen vorgestellt, die zur Lösung 
 
 Das Flag für diese Challenge ist im TCP-Paket nach dem Handshake zu finden.
 
-SOLUTION (by wasp1337): Frame 6 enthält 30B Daten --> Follow TCP-Stream --> Flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary> 
+Frame 6 enthält 30B Daten --> Follow TCP-Stream --> Flag
+</details>
 
 ---
 
@@ -25,7 +28,10 @@ In dieser Challenge sollen einige Pakete genauer analysiert werden. Im Einzelnen
 
 Die für die Flags erforderlichen Informationen werden dem Frame Nummer 4 entnommen, dem ersten, der die Daten der TCP-Sitzung enthält.
 
-SOLUTION (by wasp1337): Follow TCP-Stream ergibt die Anleitung für die Bildung der Flag: The flag is in the format ... Erforderliche Daten zusammensetzen --> Flag.
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+Follow TCP-Stream ergibt die Anleitung für die Bildung der Flag: The flag is in the format ... Erforderliche Daten zusammensetzen --> Flag.
+</details>
 
 ---
 
@@ -37,21 +43,30 @@ Um die Flag für diese erste Herausforderung zu erhalten, filtern Sie einfach di
 
 Um besser zu lernen, wie man diesen Satz von Herausforderungen löst, wird empfohlen, die entsprechende Wireshark-Dokumentation über Filterung zu lesen.
 
-SOLUTION (by wasp1337): Filter: `http` --> Frame 176 --> Flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+Filter: `http` --> Frame 176 --> Flag
+</details>
 
 ---
 ### 04 filters 2
 
 Die Lösung dieses Problems erfordert einen logischen Ausdruck, der nach der Quell-IP-Adresse (192.168.100.3) und dem Protokoll (DNS) filtert.
 
-SOLUTION (by wasp1337): Filter: `dns and ip.src == 192.168.100.3` --> Flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+Filter: `dns and ip.src == 192.168.100.3` --> Flag
+</details>
 
 ---
 ### 05 filters 3
 
 Um diese Challenge zu lösen, ist ein logischer Ausdruck erforderlich, der nach Paketen mit Kommentaren filtert.
 
-SOLUTION (by wasp1337): Filter: `frame.comment` --> Flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+Filter: `frame.comment` --> Flag
+</details>
 
 ---
 ### 06 filters 4
@@ -59,7 +74,10 @@ Die Lösung dieser Challenge erfordert einen logischen Ausdruck, der nur die Pak
 
 Die Flag muss dann standardmäßig wie folgt formatiert werden: flag{...}.
 
-SOLUTION (by wasp1337): Filter: `frame contains "Pwn all the things!!!"` --> Flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+Filter: `frame contains "Pwn all the things!!!"` --> Flag
+</details>
 
 ---
 ### 07 stream TCP
@@ -67,7 +85,10 @@ Diese Challenge konzentriert sich auf TCP-Konversationen (TCP Streams). Die Flag
 
 Da die pcap-Datei groß ist und auch viele verstreute ICMP-Pakete enthält, besteht die effizienteste Lösung darin, die betreffende Sitzung zu filtern und vollständig anzuzeigen.
 
-SOLUTION (by wasp1337): follow TCP Stream --> `The flag is incoming...` --> Flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+follow TCP Stream --> `The flag is incoming...` --> Flag
+</details>
 
 ---
 ### 08 Byte extraction
@@ -75,7 +96,10 @@ Diese Challenge konzentriert sich auf die Analyse und Extraktion der Bytes eines
 
 Um die Flag zu erhalten, müssen die Bytes dieses Pakets extrahiert und sein Inhalt analysiert werden. Weitere Informationen hierzu finden Sie in der entsprechenden Dokumentation.
 
-SOLUTION (by wasp1337): frame 6 data --> Paketbytes anzeigen, komprimiert, als Hexdump --> Flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+frame 6 data --> Paketbytes anzeigen, komprimiert, als Hexdump --> Flag
+</details>
 
 ---
 ### 09 TLS traffic
@@ -113,7 +137,10 @@ We recommend using the get function of the requests library.
 
 Deepening: it can be observed that a URL is generally composed of a schema (in this case http) identifying the mechanism for accessing the resource, an optional Internet address including a port (web-01.challs.olicyber.it) and a path (in this case / identifying the root resource). The resources are organised in a tree structure reminiscent of that of a file system, where / is the main resource, while the child resources are identified as /resource1, /resource2, /super-resource/sub-resource, /resource/annotated/on/five/levels. This makes it possible to easily represent resources that can be decomposed into smaller parts (e.g. /users the resource representing all the users of a site, while /users/luca represents a single user, Luca).
 
-SOLUTION (by wasp1337): just follow the link ;)
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+just follow the link ;)
+</details>
 
 ---
 
@@ -122,7 +149,10 @@ Die Anfrage für bestimmte Ressourcen kann parametrisiert werden, um bestimmte V
 
 Das Ziel dieser Aufgabe ist es, die Ressource http://web-02.challs.olicyber.it/server-records zu erhalten, indem der id-Parameter mit dem Flag-Wert angegeben wird. Wir empfehlen die Verwendung des params-Schlüsselworts der in der vorherigen Aufgabe beschriebenen get-Funktion.
 
-SOLUTION (by wasp1337): hxxp[://]web-02[.]challs[.]olicyber[.]it/server-records?id=flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+hxxp[://]web-02[.]challs[.]olicyber[.]it/server-records?id=flag
+</details>
 
 ---
 
