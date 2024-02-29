@@ -158,6 +158,14 @@ We recommend trying to obtain the resource normally, and then specifying a diffe
 
 SOLUTION (by wasp1337): maybe I was just lucky but visiting the webpage gave me "This XML file does not appear to have any style information associated with it. The document tree is shown below." and there was the flag ;)
 
+---
+
+### Web 05
+Among the information exchanged between client and server via HTTP headers are small pieces of information called cookies. Unlike non-standard headers, cookies are specifically designed by the HTTP standard to contain arbitrary data useful for the operation of sites and web services, and are commonly used as part of authentication mechanisms in addition to those offered by the standard.
+
+Similar to challenge number 3, the goal is to obtain the resource http://web-05.challs.olicyber.it/flag by providing the string admin in a cookie named password. We recommend using the cookies parameter of the get function used so far.
+
+SOLUTION (by wasp1337):  in BurpSuite, set target scope to http://web-05.challs.olicyber.it/flag, open website in burp browser --> Response = Unauthorized. From HTTP history sent GET request to repeater and add request cookie name=password, value=admin" --> send --> flag
 
 ---
 
