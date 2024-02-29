@@ -115,6 +115,14 @@ Deepening: it can be observed that a URL is generally composed of a schema (in t
 
 SOLUTION (by wasp1337): just follow the link ;)
 
+---
+
+### Web 02
+Die Anfrage für bestimmte Ressourcen kann parametrisiert werden, um bestimmte Versionen der betreffenden Ressource zu erhalten. Ein Blog könnte zum Beispiel eine einzige Ressource verwenden, um alle veröffentlichten Beiträge (die strukturell alle gleich sind und sich nur im Inhalt unterscheiden) zu repräsentieren, indem der gewünschte spezifische Inhalt über einen numerischen Parameter id identifiziert wird.
+
+Das Ziel dieser Aufgabe ist es, die Ressource http://web-02.challs.olicyber.it/server-records zu erhalten, indem der id-Parameter mit dem Flag-Wert angegeben wird. Wir empfehlen die Verwendung des params-Schlüsselworts der in der vorherigen Aufgabe beschriebenen get-Funktion.
+
+SOLUTION (by wasp1337): hxxp[://]web-02[.]challs[.]olicyber[.]it/server-records?id=flag
 
 ---
 
