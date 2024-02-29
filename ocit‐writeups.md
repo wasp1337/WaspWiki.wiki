@@ -182,6 +182,17 @@ SOLUTION (by wasp1337):  in BurpSuite, set target scope to http://web-6.challs.o
 
 ---
 
+### Web 07
+It may sometimes be interesting for a client to know the metadata of a resource without necessarily having to receive its entire representation (think for instance of the case of a large file). It is precisely for these cases that the HTTP protocol provides the HEAD verb, designed to obtain in response the headers of an equivalent GET request, but without performing the transfer of the resource.
+
+The headers returned should be identical to those of an analogous GET request but, as in the case of the Accept header, a faulty or misconfigured server may accidentally leak additional information that would not be included in the response to a normal GET request.
+
+The objective of this challenge is to make a HEAD request to the resource http://web-07.challs.olicyber.it/ and observe the returned headers. We recommend using the head function of the requests library, which is used in a similar way to the get function.
+
+SOLUTION (by wasp1337): [ViewDNS.info](https://viewdns.info/) --> Tools --> Get HTTP Headers -- enter http://web-07.challs.olicyber.it --> flag
+
+---
+
 ## Cryptography
 ### Crypto 1 - Encoding
 
