@@ -6,6 +6,8 @@
  \___/|_|_|\___|\__, |_.__/ \___|_|       \_/\_/ |_|  |_|\__\___|\__,_| .__/|___/
                 |___/                                                 |_|        
 ```
+Translated from Italian language
+
 # Introduction 
 ## Network Security (Wireshark)
 
@@ -87,9 +89,37 @@ SOLUTION:
 
 ---
 
+## Web Security
+### Web 01 - GET request
+This series of introductory web security challenges will introduce the HTTP protocol and the main web technologies commonly associated with it, and some simple tools for interacting with it.
+
+The individual challenges will follow the jeopardy model, thus focusing on obtaining flags.
+
+The examples and explanations proposed will refer to the Python language and its standard library, as well as to the requests and BeautifulSoup libraries, which we therefore recommend installing in order to best follow this path.
+
+Installation of the recommended libraries on Debian and Ubuntu Linux
+
+`sudo apt install python3-requests python3-bs4`
+
+On Windows systems, manually install the Python interpreter obtainable from the official Python project website and run in the command prompt
+
+`pip install requests bs4`
+
+Conceived to facilitate access to hypertext documents, the HyperText Transfer Protocol HTTP is used today to transfer information of all kinds to and from remote servers over the network. This information is organised into resources, identified by address strings called URLs (Unified Resource Locators), and the basic operations that can be performed on these resources are called HTTP verbs.
+
+The simplest of these verbs, GET, is used to obtain a resource from a remote server. The objective of this challenge is to obtain the text of the root resource from the server web-01.challs.olicyber.it, identified by the URL http://web-01.challs.olicyber.it/.
+
+We recommend using the get function of the requests library.
+
+Deepening: it can be observed that a URL is generally composed of a schema (in this case http) identifying the mechanism for accessing the resource, an optional Internet address including a port (web-01.challs.olicyber.it) and a path (in this case / identifying the root resource). The resources are organised in a tree structure reminiscent of that of a file system, where / is the main resource, while the child resources are identified as /resource1, /resource2, /super-resource/sub-resource, /resource/annotated/on/five/levels. This makes it possible to easily represent resources that can be decomposed into smaller parts (e.g. /users the resource representing all the users of a site, while /users/luca represents a single user, Luca).
+
+SOLUTION (by nn):
+
+
+---
+
 ## Cryptography
 ### Crypto 1 - Encoding
-crypto1
 
 In dieser Challenge-Serie werden wir einige der Grundlagen vorstellen, die zur Lösung kryptografischer Probleme erforderlich sind. Zunächst einmal ist es gut, das Konzept der Kodierung zu verstehen. Eine Kodierung ist ein System von Signalen oder Symbolen, die üblicherweise zur Darstellung von Informationen verwendet werden. Grundsätzlich wird jede Information in einem Computer durch Folgen von 0 und 1 (Bits) dargestellt. Diese sind jedoch recht unhandlich, so dass ihnen in der Regel eine weitere Kodierung überlagert wird, wenn dies sinnvoll ist.
 
