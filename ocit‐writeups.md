@@ -141,6 +141,26 @@ SOLUTION (by wasp1337): in BurpSuite, set target scope to http://web-03.challs.o
 
 ---
 
+### Web 04
+That of a resource, in HTTP, is a very abstract concept. A resource does not necessarily designate a file on a disk, but could just as easily be a hardware device, the contents of a database, the output of a programme, or more generally anything that can be abstractly represented as a collection of data.
+
+When we 'request a resource' through HTTP, we are not really receiving the original resource (which in some cases is not even physically transferable through the network, think of the example of a hardware device), but a representation of it.
+
+The resources offered by a server usually have a single representation, but in some cases it is possible to request (and receive) several equivalent representations, so that the format that is easiest for the client to process can be chosen.
+
+The Accept header sent as part of the request specifies a list of formats that the client considers 'acceptable' in order of preference, using a classification system known as the MIME type (a complete list of available MIME types may be consulted on the official site of the IANA organisation responsible for assigning them).
+
+Sometimes, for instance due to inattention related to the different characteristics of the various formats, the various representations of a resource are not truly equivalent, and an alternative representation may reveal additional information that was thought to be secret.
+
+The objective of this challenge is to request the resource http://web-04.challs.olicyber.it/users using the alternative representation application/xml instead of the default application/json.
+
+We recommend trying to obtain the resource normally, and then specifying a different representation type (application/xml) via the Accept header.
+
+SOLUTION (by wasp1337): maybe I was just lucky but visiting the webpage gave me "This XML file does not appear to have any style information associated with it. The document tree is shown below." and there was the flag ;)
+
+
+---
+
 ## Cryptography
 ### Crypto 1 - Encoding
 
