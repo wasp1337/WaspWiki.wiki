@@ -126,6 +126,21 @@ SOLUTION (by wasp1337): hxxp[://]web-02[.]challs[.]olicyber[.]it/server-records?
 
 ---
 
+### Web 03
+When an HTTP request is sent, in addition to the verb, the path to the desired resource and any associated parameters, some additional information is communicated to the server in fields called headers (from the fact that they are sent in the first part of the HTTP message). Similarly, the server will also attach headers to the response in addition to the requested content. These headers differ from the GET request parameters in that they are not used to specify the requested resource, but contain information regarding the client (called the user-agent), the server and the communication channel, metadata associated with the resource, and any debugging information.
+
+These headers are generally inserted automatically by the client and server libraries and belong to a standard set defined as part of the protocol itself; however, additional ones may be specified to meet the needs of particular applications. These non-standard headers normally have names beginning with X- and when sent to a system unable to recognise them are usually ignored.
+
+In this challenge, a non-standard header has been used to provide a homegrown authentication mechanism. The goal is to obtain the resource text at http://web-03.challs.olicyber.it/flag, but the server will only respond to requests that contain the X-Password header containing the correct password, admin.
+
+We recommend using the headers keyword of the get function used in previous challenges.
+
+N.B.: the HTTP protocol already provides several authentication mechanisms via the standard Authorisation header, which are generally more complex than the 'craft' authentication example presented in this challenge. Rather than manipulating the Authorization header directly, when necessary libraries such as requests provide specific methods to interface with it.
+
+SOLUTION (by wasp1337): in BurpSuite, set target scope to http://web-03.challs.olicyber.it/flag, open website in burp browser --> Response = Unauthorized. From HTTP history sent GET request to repeater and add request header "X-Password:admin" --> send --> flag
+
+---
+
 ## Cryptography
 ### Crypto 1 - Encoding
 
