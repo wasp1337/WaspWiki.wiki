@@ -261,10 +261,29 @@ In Burp Suite Browser visit website, you get an answer that tells you that this 
 ---
 
 ### Web 09 POST
+application/x-www-form-urlencoded, in spite of its historical diffusion, is an obsolescent format and poorly suited to representing structured data, so it has been gradually supplanted, in those applications that do not require compatibility with the traditional web form submission mechanism, by more modern formats such as XML and JSON.
 
+The latter, in particular, by virtue of its simplicity of use in JavaScript, the most widespread web programming language, has rapidly established itself as a new de-facto standard, whereby libraries such as Requests offer shortcuts to send POST requests with bodies encoded in JSON with the same ease offered for the old system, as well as to automatically decode any resources returned in that format by the server in replies.
+
+Similarly to the previous one, the objective of this challenge is to send a POST request towards the resource http://web-09.challs.olicyber.it/login by supplying in JSON format the value pair "username": "admin" and "password": "admin", similarly to a hypothetical login operation towards a web service. The flag will be returned in the text of the response to the operation.
 <details>
 <summary>SOLUTION (by wasp1337)</summary>
+In Burp Suite Browser visit website, you get an answer that tells you that this method is not allowed (GET). Send the GET request to the repeater and change GET to POST. Add the credentials as json. Send --> flag
+`POST /login HTTP/1.1`
+`Host: web-09.challs.olicyber.it`
+`Upgrade-Insecure-Requests: 1`
+`User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.6167.160 Safari/537.36`
+`Accept: text/html,application/json,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7`
+`Accept-Encoding: gzip, deflate, br`
+`Accept-Language: de-DE,de;q=0.9,en-US;q=0.8,en;q=0.7`
+`Connection: close`
+`Content-Type: application/json`
+`Content-Length: 47`
 
+`{`
+`"username":"admin",`
+`"password":"admin"`
+`}`
 </details>
 
 ---
