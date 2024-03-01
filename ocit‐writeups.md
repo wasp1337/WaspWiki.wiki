@@ -148,7 +148,7 @@ just follow the link ;)
 
 ---
 
-### Web 02
+### Web 02 GET
 Die Anfrage für bestimmte Ressourcen kann parametrisiert werden, um bestimmte Versionen der betreffenden Ressource zu erhalten. Ein Blog könnte zum Beispiel eine einzige Ressource verwenden, um alle veröffentlichten Beiträge (die strukturell alle gleich sind und sich nur im Inhalt unterscheiden) zu repräsentieren, indem der gewünschte spezifische Inhalt über einen numerischen Parameter id identifiziert wird.
 
 Das Ziel dieser Aufgabe ist es, die Ressource http://web-02.challs.olicyber.it/server-records zu erhalten, indem der id-Parameter mit dem Flag-Wert angegeben wird. Wir empfehlen die Verwendung des params-Schlüsselworts der in der vorherigen Aufgabe beschriebenen get-Funktion.
@@ -160,7 +160,7 @@ hxxp[://]web-02[.]challs[.]olicyber[.]it/server-records?id=flag
 
 ---
 
-### Web 03
+### Web 03 GET
 When an HTTP request is sent, in addition to the verb, the path to the desired resource and any associated parameters, some additional information is communicated to the server in fields called headers (from the fact that they are sent in the first part of the HTTP message). Similarly, the server will also attach headers to the response in addition to the requested content. These headers differ from the GET request parameters in that they are not used to specify the requested resource, but contain information regarding the client (called the user-agent), the server and the communication channel, metadata associated with the resource, and any debugging information.
 
 These headers are generally inserted automatically by the client and server libraries and belong to a standard set defined as part of the protocol itself; however, additional ones may be specified to meet the needs of particular applications. These non-standard headers normally have names beginning with X- and when sent to a system unable to recognise them are usually ignored.
@@ -178,7 +178,7 @@ in BurpSuite, set target scope to http://web-03.challs.olicyber.it/flag, open we
 
 ---
 
-### Web 04
+### Web 04 accept header
 That of a resource, in HTTP, is a very abstract concept. A resource does not necessarily designate a file on a disk, but could just as easily be a hardware device, the contents of a database, the output of a programme, or more generally anything that can be abstractly represented as a collection of data.
 
 When we 'request a resource' through HTTP, we are not really receiving the original resource (which in some cases is not even physically transferable through the network, think of the example of a hardware device), but a representation of it.
@@ -200,7 +200,7 @@ maybe I was just lucky but visiting the webpage gave me "This XML file does not 
 
 ---
 
-### Web 05
+### Web 05 cookie
 Among the information exchanged between client and server via HTTP headers are small pieces of information called cookies. Unlike non-standard headers, cookies are specifically designed by the HTTP standard to contain arbitrary data useful for the operation of sites and web services, and are commonly used as part of authentication mechanisms in addition to those offered by the standard.
 
 Similar to challenge number 3, the goal is to obtain the resource http://web-05.challs.olicyber.it/flag by providing the string admin in a cookie named password. We recommend using the cookies parameter of the get function used so far.
@@ -212,7 +212,7 @@ in BurpSuite, set target scope to http://web-05.challs.olicyber.it/flag, open we
 
 ---
 
-### Web 06
+### Web 06 cookie
 The cookie mechanism is not a redundant mechanism compared to the other types of parameter observed so far. In contrast to them, in fact, the server is able to request the installation of cookies provided by it in the client's memory. These cookies are associated with the site that generated them, and may contain an expiry date.
 
 In web browsers this storage is handled automatically, and saved cookies are automatically sent in subsequent requests sent to the same site, and deleted when the specified date is reached. In this way they can be used to identify a session with a specific client, i.e. a series of consecutive requests made by the same device, even when several devices are connected to the Internet through the same sub-network and thus share IP addresses.
@@ -228,7 +228,7 @@ in BurpSuite, set target scope to http://web-6.challs.olicyber.it, open http://w
 
 ---
 
-### Web 07
+### Web 07 HEAD
 It may sometimes be interesting for a client to know the metadata of a resource without necessarily having to receive its entire representation (think for instance of the case of a large file). It is precisely for these cases that the HTTP protocol provides the HEAD verb, designed to obtain in response the headers of an equivalent GET request, but without performing the transfer of the resource.
 
 The headers returned should be identical to those of an analogous GET request but, as in the case of the Accept header, a faulty or misconfigured server may accidentally leak additional information that would not be included in the response to a normal GET request.
@@ -242,7 +242,7 @@ The objective of this challenge is to make a HEAD request to the resource http:/
 
 ---
 
-### Web 08
+### Web 08 POST
 So far, we have dealt exclusively with obtaining resources from the server, but HTTP also provides tools for the reverse operation. These are the POST and PUT verbs, which allow you to send a resource to the server by specifying a destination address. The difference between the two methods is subtle, but we will only deal with POST, by far the most used of the two, being the system associated, for example, with sending the content of forms that are included in many websites.
 
 In principle, the representation of the resource sent in the body of a POST request may use any format but, for historical reasons, when using the browser's built-in sending mechanism to send the content of a form, this is normally encoded using a specific legacy format used exclusively for web forms, known in the MIME classification as application/x-www-form-urlencoded. For this reason, many servers that receive data from users via POST requests preferentially accept this format, even when the data source is not a web form.
@@ -256,6 +256,42 @@ The application/x-www-form-urlencoded format is relatively complicated to reprod
 application/x-www-form-urlencoded: the keys and values are encoded in key-value tuples separated by '&', with a '=' between the key and the value. Non-alphanumeric characters in both keys and values are URL encoded - a way of encoding key-value pairs as a string in the format of key1=value1&key2=value2.
 
 In Burp Suite Browser visit website, you get an answer that tells you that this method is not allowed (GET). Send the GET request to the repeater and change GET to POST. Add the credentials as Request body parameters. Send --> flag
+</details>
+
+---
+
+### Web 09 POST
+
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+
+</details>
+
+---
+
+### Web 10 OPTIONS
+
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+
+</details>
+
+---
+
+### Web 11 CSRF token
+
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+
+</details>
+
+---
+
+### Web 12 
+
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+
 </details>
 
 ---
