@@ -361,7 +361,34 @@ This works, but sending it as a GET request to /flag_piece fails with "Unauthori
 
 ---
 
-### Web 12 
+### Web 17 Logic SQL injection
+
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+`admin' OR 1=1 --'`
+</details>
+
+---
+
+### Web 18 SQLi 2: UNION based SQL injection
+
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+`1' UNION SELECT * FROM dummy_data WHERE id>='2` shows that there are 4 entries, but no flag yet... Click Avanti. --> TBD
+</details>
+
+---
+
+### Web 19 
+
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+
+</details>
+
+---
+
+### Web 20 
 
 <details>
 <summary>SOLUTION (by wasp1337)</summary>
@@ -527,6 +554,15 @@ Dieses Bild enthält eine geheimnisvolle Botschaft. Kannst du sie finden?
 <details>
 <summary>SOLUTION (by wasp1337)</summary>
 GIF mit 8 Frames, capture mit [Online GIF-Tools](https://onlinegiftools.com/play-gif) --> Frame 4 --> Flag
+</details>
+
+---
+
+### Suoni Misteriosi (wav)
+Hier bekommt man ein .wav file.
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+I did a spectral analysis of the wav file with [dcode Spectral Analyzer](https://www.dcode.fr/spectral-analysis#q3) and transformed the result into Morse code. In CyberChef I used from Morse code and to kebab case --> flag{result}
 </details>
 
 ---
