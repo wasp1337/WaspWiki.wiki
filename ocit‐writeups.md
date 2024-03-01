@@ -294,10 +294,14 @@ Content-Length: 47
 ---
 
 ### Web 10 OPTIONS
+We have so far observed various ways of interacting with the resources that an HTTP server makes available, in the form of the verbs GET, HEAD and POST, but not all of these operations are supported by all types of resources. For instance, it does not make sense to perform a POST request against a read-only resource. In order to know the operations supported by a given resource, HTTP provides the verb OPTIONS. An OPTIONS request returns the list of supported verbs within the Allow header.
 
+It may sometimes be interesting to intentionally try to use an unsupported verb. Normally, a server should handle unsupported requests cleanly, but in the presence of incorrect configurations or programming errors, using an unexpected method can lead to a crash. Crashes and, more generally, unanticipated operations can reveal interesting information that is hidden in the normal use of a web service.
+
+The objective of this challenge is to determine the set of supported verbs for the resource http://web-10.challs.olicyber.it/, try to use an uncommon and unexpected one, and observe the response. The requests library also provides functions similar to the get function for less common verbs, such as put and patch.
 <details>
 <summary>SOLUTION (by wasp1337)</summary>
-
+In Burp Suite Browser visit website. Send the GET request to the repeater and change GET to POST or PUT or PATCH. Send --> flag
 </details>
 
 ---
