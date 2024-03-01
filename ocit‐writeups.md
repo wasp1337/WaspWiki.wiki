@@ -253,7 +253,9 @@ The application/x-www-form-urlencoded format is relatively complicated to reprod
 
 <details>
 <summary>SOLUTION (by wasp1337)</summary>
+application/x-www-form-urlencoded: the keys and values are encoded in key-value tuples separated by '&', with a '=' between the key and the value. Non-alphanumeric characters in both keys and values are URL encoded - a way of encoding key-value pairs as a string in the format of key1=value1&key2=value2.
 
+In Burp Suite Browser visit website, you get an answer that tells you that this method is not allowed (GET). Send the GET request to the repeater and change GET to POST. Add the credentials as Request body parameters. Send --> flag
 </details>
 
 ---
