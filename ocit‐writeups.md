@@ -104,12 +104,16 @@ frame 6 data --> Paketbytes anzeigen, komprimiert, als Hexdump --> Flag
 ---
 ### 09 TLS traffic
 
-SOLUTION: 
+<details>
+<summary>SOLUTION (by ???)</summary>
+</details> 
 
 ---
 ### 10 Esporta oggetti
 
-SOLUTION: 
+<details>
+<summary>SOLUTION (by ???)</summary>
+</details> 
 
 ---
 
@@ -167,7 +171,10 @@ We recommend using the headers keyword of the get function used in previous chal
 
 N.B.: the HTTP protocol already provides several authentication mechanisms via the standard Authorisation header, which are generally more complex than the 'craft' authentication example presented in this challenge. Rather than manipulating the Authorization header directly, when necessary libraries such as requests provide specific methods to interface with it.
 
-SOLUTION (by wasp1337): in BurpSuite, set target scope to http://web-03.challs.olicyber.it/flag, open website in burp browser --> Response = Unauthorized. From HTTP history send GET request to repeater and add request header "X-Password:admin" --> send --> flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+in BurpSuite, set target scope to http://web-03.challs.olicyber.it/flag, open website in burp browser --> Response = Unauthorized. From HTTP history send GET request to repeater and add request header "X-Password:admin" --> send --> flag
+</details>
 
 ---
 
@@ -186,7 +193,10 @@ The objective of this challenge is to request the resource http://web-04.challs.
 
 We recommend trying to obtain the resource normally, and then specifying a different representation type (application/xml) via the Accept header.
 
-SOLUTION (by wasp1337): maybe I was just lucky but visiting the webpage gave me "This XML file does not appear to have any style information associated with it. The document tree is shown below." and there was the flag ;)
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+maybe I was just lucky but visiting the webpage gave me "This XML file does not appear to have any style information associated with it. The document tree is shown below." and there was the flag ;)
+</details>
 
 ---
 
@@ -195,7 +205,10 @@ Among the information exchanged between client and server via HTTP headers are s
 
 Similar to challenge number 3, the goal is to obtain the resource http://web-05.challs.olicyber.it/flag by providing the string admin in a cookie named password. We recommend using the cookies parameter of the get function used so far.
 
-SOLUTION (by wasp1337):  in BurpSuite, set target scope to http://web-05.challs.olicyber.it/flag, open website in burp browser --> Response = Unauthorized. From HTTP history send GET request to repeater and add request cookie name=password, value=admin" --> send --> flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+in BurpSuite, set target scope to http://web-05.challs.olicyber.it/flag, open website in burp browser --> Response = Unauthorized. From HTTP history send GET request to repeater and add request cookie name=password, value=admin" --> send --> flag
+</details>
 
 ---
 
@@ -208,7 +221,10 @@ The objective of this challenge is to execute a GET request to the http://web-06
 
 The get function of the requests library used so far adopts a stateless model, i.e. it does not use any of the information previously received from the server in composing subsequent requests. To complete this challenge, it is advisable to instantiate an object of class Session and execute requests via its get method, which differs from the normal get function precisely in that it stores this information within the object, partially emulating the behaviour of a browser.
 
-SOLUTION (by wasp1337):  in BurpSuite, set target scope to http://web-6.challs.olicyber.it, open http://web-6.challs.olicyber.it/token in burp browser --> From HTTP history send GET request to repeater and change /token to /flag --> send --> flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+in BurpSuite, set target scope to http://web-6.challs.olicyber.it, open http://web-6.challs.olicyber.it/token in burp browser --> From HTTP history send GET request to repeater and change /token to /flag --> send --> flag
+</details>
 
 ---
 
@@ -219,7 +235,26 @@ The headers returned should be identical to those of an analogous GET request bu
 
 The objective of this challenge is to make a HEAD request to the resource http://web-07.challs.olicyber.it/ and observe the returned headers. We recommend using the head function of the requests library, which is used in a similar way to the get function.
 
-SOLUTION (by wasp1337): [ViewDNS.info](https://viewdns.info/) --> Tools --> Get HTTP Headers -- enter http://web-07.challs.olicyber.it --> flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+[ViewDNS.info](https://viewdns.info/) --> Tools --> Get HTTP Headers -- enter http://web-07.challs.olicyber.it --> flag
+</details>
+
+---
+
+### Web 08
+So far, we have dealt exclusively with obtaining resources from the server, but HTTP also provides tools for the reverse operation. These are the POST and PUT verbs, which allow you to send a resource to the server by specifying a destination address. The difference between the two methods is subtle, but we will only deal with POST, by far the most used of the two, being the system associated, for example, with sending the content of forms that are included in many websites.
+
+In principle, the representation of the resource sent in the body of a POST request may use any format but, for historical reasons, when using the browser's built-in sending mechanism to send the content of a form, this is normally encoded using a specific legacy format used exclusively for web forms, known in the MIME classification as application/x-www-form-urlencoded. For this reason, many servers that receive data from users via POST requests preferentially accept this format, even when the data source is not a web form.
+
+The objective of this challenge is to send a POST request to the resource http://web-08.challs.olicyber.it/login by providing in the format application/x-www-form-urlencoded the value pair 'username': 'admin' and 'password': 'admin', analogous to a hypothetical operation of sending a login form on a website. The flag will be returned in the text of the reply to the operation.
+
+The application/x-www-form-urlencoded format is relatively complicated to reproduce but, just like other parts of the HTTP protocol observed so far, it essentially represents a sequence of key-value pairs, and the requests library provides a mechanism to generate it automatically from a Python dictionary. We recommend using the date parameter of the requests library's post function.
+
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+
+</details>
 
 ---
 
@@ -236,9 +271,11 @@ Das Flag für diese Aufgabe erhält man, indem man diese Zahlen in die entsprech
 
 [102, 108, 97, 103, 123, 117, 103, 104, 95, 78, 117, 109, 66, 51, 114, 53, 95, 52, 49, 114, 51, 52, 100, 121, 125]
 
-SOLUTION (by wasp1337):
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
 In Cyberchef: 
 Leerzeichen und [] entfernen --> From Charcode, Delimiter Comma, Base 10 --> Flag
+</details>
 
 ---
 ### Crypto 2 - Encoding 2
@@ -258,8 +295,10 @@ Um das Flag zu erhalten, wird die folgende Zeichenkette in die entsprechende Byt
 
 666c61677b68337834646563696d616c5f63346e5f62335f41424144424142457d
 
-SOLUTION (by wasp1337): 
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
 In Cyberchef: From HEX, Delimiter none --> Flag
+</details>
 
 ---
 
@@ -287,7 +326,8 @@ Das Flag dieser Aufgabe ist in zwei Hälften unterteilt: Der erste Teil wird aus
 
 `664813035583918006462745898431981286737635929725`
 
-SOLUTION (by wasp1337): 
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
 In Cyberchef: 1. Teil from Base 64
 oder python idle:
 ```
@@ -296,6 +336,7 @@ from base64 import b64decode
 print(b64decode('ZmxhZ3t3NDF0XzF0c19hbGxfYjE=='))
 ```
 2. Teil: tbd
+</details>
 
 ### Crypto 4 - XOR 1
 Eine sehr einfache und wirksame Methode, eine Nachricht zu verschleiern, ist die Verwendung von xor mit einem geheimen Schlüssel. Die Definition bezieht sich auf logische Variablen (Wahr/Falsch), aber das Konzept kann schnell und natürlich auf Bit-Strings ausgedehnt werden: Das xor zwischen zwei binären Sequenzen wird so zum Bit-zu-Bit-xor.
@@ -314,9 +355,12 @@ Um das Flag für diese Aufgabe zu erhalten, xorieren Sie diese beiden Nachrichte
 m1 = 158bbd7ca876c60530ee0e0bb2de20ef8af95bc60bdf 
 m2 = 73e7dc1bd30ef6576f883e79edaa48dcd58e6aa82aa2
 
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
 m1 = 15 8b bd 7c a8 76 c6 05 30 ee 0e 0b b2 de 20 ef 8a f9 5b c6 0b df --> bin
 m2 = 73 e7 dc 1b d3 0e f6 57 6f 88 3e 79 ed aa 48 dc d5 8e 6a a8 2a a2 --> bin
 --> byteweise m1 XOR m2 --> bin to ASCII --> Flag
+</details>
 
 ---
 ## crypto 5 - XOR 2
@@ -326,7 +370,10 @@ ciphertext = 104e137f425954137f74107f525511457f5468134d7f146c4c
 
 Das Flag ist 'flag{' + Klartext + '}'.
 
-SOLUTION: 
+<details>
+<summary>SOLUTION (by ???)</summary>
+
+</details>
 
 ---
 
@@ -349,26 +396,34 @@ SOLUTION:
 ### Bright_sun - (image)
 Auf einer alten Festplatte fand ich ein Foto von einem Strandurlaub vor vielen Jahren. Ich erinnere mich noch an die Tage am Strand unter dem Sonnenschirm, im Badeanzug und mit Sonnenbrille! Ich frage mich, warum unter all den Fotos nur noch dieses eine übrig ist?
 
-SOLUTION (by wasp1337): In Photoshop öffnen und die Helligkeit herabsetzen, bis die Flag erscheint.
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+In Photoshop öffnen und die Helligkeit herabsetzen, bis die Flag erscheint.
+</details>
 
 ---
 ### Dashed - (Misc)
 Heute Morgen habe ich eine E-Mail erhalten, die diese Nachricht enthielt, aber ich kann nicht herausfinden, was sie bedeutet. Können Sie mir helfen, sie zu entziffern?
-
-SOLUTION (by wasp1337):
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
 In Cyberchef: from morsecode --> from Hex --> from binary --> from base64 --> flag
+</details>
 
 ---
 ### Bel Paesaggio (GIF)
 Dieses Bild enthält eine geheimnisvolle Botschaft. Kannst du sie finden?
-
-SOLUTION (by wasp1337): GIF mit 8 Frames, capture mit [Online GIF-Tools](https://onlinegiftools.com/play-gif) --> Frame 4 --> Flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+GIF mit 8 Frames, capture mit [Online GIF-Tools](https://onlinegiftools.com/play-gif) --> Frame 4 --> Flag
+</details>
 
 ---
 ### Byte-flag (image)
 Ich habe die Flagge im Bild verloren, können Sie sie finden?
-
-SOLUTION (by wasp1337): Bild in Cyberchef, ohne Recipy --> Ende der Codeansicht --> Flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+Bild in Cyberchef, ohne Recipy --> Ende der Codeansicht --> Flag
+</details>
 
 ---
 
@@ -376,37 +431,51 @@ SOLUTION (by wasp1337): Bild in Cyberchef, ohne Recipy --> Ende der Codeansicht 
 ### Sniff'n'byte (Wireshark)
 Oh nein! Es scheint, dass jemand unseren Server mit Spyware infiziert hat und sensible Daten ausspioniert! Schnüffeln Sie herum und finden Sie heraus, welche Informationen die Malware an die böswilligen Parteien sendet!
 
-SOLUTION (by wasp1337): follow tcp-stream --> to hex --> flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+follow tcp-stream --> to hex --> flag
+</details>
 
 ---
 ### Protocollo datagramma utente (Wireshark)
 Können Sie die Flag zwischen all diesen Paketen rekonstruieren?
-
-SOLUTION (by wasp1337): follow udp stream --> stream 1 --> flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+follow udp stream --> stream 1 --> flag
+</details>
 
 ---
 ### G4tto (Wireshark)
 Kannst du die Katze finden?
-
-SOLUTION (by wasp1337): Datei --> Objekt exportieren --> http --> Frame 325 Gatto.jpeg --> flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+Datei --> Objekt exportieren --> http --> Frame 325 Gatto.jpeg --> flag
+</details>
 
 ---
 ### easy stream (Wireshark)
 Können Sie dem Stream folgen?
-
-SOLUTION (by wasp1337): follow tcp stream --> stream 10 --> flag
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+follow tcp stream --> stream 10 --> flag
+</details>
 
 ---
 ### Useless (Wireshark)
 Ich habe diese Datei von einem sehr wichtigen Server gestohlen, aber ich kann in diesen Paketen nichts Nützliches finden, ihre Sicherheit ist undurchdringlich. Die Pakete sind alle verschlüsselt oder unbrauchbar, besser woanders suchen.
 
-SOLUTION:
+<details>
+<summary>SOLUTION (by ???)</summary>
+
+</details>
 
 ---
 ### Poca Cola (Wireshark)
 Ich habe mich drei Tage lang unter einem Tisch im Poca Cola-Hauptquartier versteckt, ich habe ihre gesamte Kommunikation zurückverfolgt! Bitte finde das Geheimrezept, damit ich hier rauskomme...
 
-SOLUTION (by wasp1337): Filter: http.request.method==POST --> Frame 18626 enthält ricetta.txt.zip --> password protected -->  john:
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
+Filter: http.request.method==POST --> Frame 18626 enthält ricetta.txt.zip --> password protected -->  john:
 
 ```
 .\zip2john.exe .ricetta.txt.zip > ricetta.txt
@@ -414,6 +483,7 @@ SOLUTION (by wasp1337): Filter: http.request.method==POST --> Frame 18626 enthä
 ```
 
 --> tbd
+</details>
 
 ---
 ### Wordwang
@@ -422,7 +492,8 @@ Nach dem spektakulären Erfolg von NumberWang gibt es nun eine neue Ausgabe des 
 Sie können sich mit dem Fernservice verbinden mit:
 `ncat wordwang.challs.olicyber.it 10601`
 
-SOLUTION (by wasp1337):
+<details>
+<summary>SOLUTION (by wasp1337)</summary>
 Follow TCP stream --> Anleitung -->
 ```
 ncat wordwang.challs.olicyber.it 10601
@@ -432,6 +503,7 @@ hole
 That's wordwang! Here's the flag:
 ```
 -->flag
+</details>
 
 ---
 
@@ -443,8 +515,8 @@ SOLUTION:
 ---
 ## Web Security
 ### No_Robots_Here - Web (robots.txt)
-SOLUTION (by kirkokirk):
-
+<details>
+<summary>SOLUTION (by kirkokirk)</summary>
 -->No robots? -> robots.txt?
 
 http://no-robots.challs.olicyber.it/robots.txt
@@ -452,6 +524,7 @@ http://no-robots.challs.olicyber.it/robots.txt
 -->Try to open .html
 
 http://no-robots.challs.olicyber.it//I77p0mhKjr.html
+</details>
 
 ---
 ### Headache - Web (Get-Header) 
@@ -459,9 +532,10 @@ http://no-robots.challs.olicyber.it//I77p0mhKjr.html
 Wenn wir eine Webseite laden, kommunizieren wir mit einem Server, aber was antwortet er uns?
 http://headache.challs.olicyber.it/
 
-SOLUTION (by kirkokirk):
-
+<details>
+<summary>SOLUTION (by kirkokirk)</summary>
 -->Headache -> something in header?-> look at header in inspect modus of Browser-> we find a flag field with flag
+</details>
 
 ---
 ### Just a reminder- Web (javascript, AES)<br>
@@ -469,7 +543,8 @@ Ich habe auf einer unbenannten Website ein Anmeldeformular gefunden, habe aber k
 Würden Sie versuchen, sich für mich einzuloggen?<br>
 Website: http://just-a-reminder.challs.olicyber.it<br>
 
-SOLUTION (by kirkokirk):<br>
+<details>
+<summary>SOLUTION (by kirkokirk)</summary>
 -->Inspector Mode in Firefox and make login attempt<br>
 -->Look at default.js code (that is executed at login)<br>
 ![image](https://github.com/wasp1337/WaspWiki/assets/152408442/ed2aa750-5f22-455c-b49d-84a689816087)
@@ -480,11 +555,12 @@ AES_decrypt('U2FsdGVkX1/JEKDXgPl2RqtEgj0LMdp8/Q1FQelH7whIP49sq+WvNOeNjjXwmdrl', 
 "v3ry_l337_p455w0rd_!"
 ```
 -->Login with user admin and password to get flag
+</details>
 
 ## Crypto
 ### Tutte le strade portano a Roma - Crypto (Caesar) 
-SOLUTION (by kirkokirk):
-
+<details>
+<summary>SOLUTION (by kirkokirk)</summary>
 -->cixd{xsb_zxbpxo_jlofqrof_qb_pxirqxkq} Looks like Shifted /Rotated letters
 
 -->Cixd -> flag?...would be rotated +3 ?
@@ -493,6 +569,7 @@ SOLUTION (by kirkokirk):
 
 -->eg. Try with cyberchef:
 https://gchq.github.io/CyberChef/#recipe=ROT13(true,true,false,3/disabled)ROT13_Brute_Force(true,true,false,100,0,true,'')&input=Y2l4ZHt4c2JfenhicHhvX2psb2Zxcm9mX3FiX3B4aXJxeGtxfQ
+</details>
 
 ---
 
@@ -503,20 +580,21 @@ AAAABAAAAAAAABAABBBAABBABABAAABAABAABAABAABBBAABBAAAAABAABAABAABBBBAAA<br>
 Die Flagge hat nicht das Standardformat, also entschlüsseln Sie die Nachricht und fügen Sie sie anstelle von Punkten ein: flag{...}<br>
 HINT: Bacon tastes good ....
 
-SOLUTION (by kirkokirk):
-
+<details>
+<summary>SOLUTION (by kirkokirk)</summary>
 ->Bacon (Speck)-> Bacon Decode?:<br>
 https://de.wikipedia.org/wiki/Bacon-Chiffre
 
 ->With Cyberchef:<br>
 https://gchq.github.io/CyberChef/#recipe=Bacon_Cipher_Decode('Complete','A/B',false)&input=QUFBQUJBQUFBQUFBQUJBQUJCQkFBQkJBQkFCQUFBQkFBQkFCQUFCQUFCQkJBQkFBQkJBQUFBQUJBQUJBQkFBQkJCQkFBQSA
+</details>
 
 ---------------------
 
 ## Software Security
 ### Hidden Variable - Software Security (Binaries)
-SOLUTION (by kirkokirk):
-
+<details>
+<summary>SOLUTION (by kirkokirk)</summary>
 ->Look for filetype
 
 └─$ file hidden_variable
@@ -548,5 +626,6 @@ Accidenti, sembra corrotta! Dove avrò lasciato l'originale?
 00003040: 3500 0000 3300 0000 6400 0000 5f00 0000  ?...?...?...?...
 ................
 ```
+</details>
 
 ----
