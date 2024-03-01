@@ -269,21 +269,26 @@ Similarly to the previous one, the objective of this challenge is to send a POST
 <details>
 <summary>SOLUTION (by wasp1337)</summary>
 In Burp Suite Browser visit website, you get an answer that tells you that this method is not allowed (GET). Send the GET request to the repeater and change GET to POST. Add the credentials as json. Send --> flag
-`POST /login HTTP/1.1`
-`Host: web-09.challs.olicyber.it`
-`Upgrade-Insecure-Requests: 1`
-`User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.6167.160 Safari/537.36`
-`Accept: text/html,application/json,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7`
-`Accept-Encoding: gzip, deflate, br`
-`Accept-Language: de-DE,de;q=0.9,en-US;q=0.8,en;q=0.7`
-`Connection: close`
-`Content-Type: application/json`
-`Content-Length: 47`
 
-`{`
-`"username":"admin",`
-`"password":"admin"`
-`}`
+```
+POST /login HTTP/1.1
+Host: web-09.challs.olicyber.it
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.6167.160 Safari/537.36
+Accept: text/html,application/json,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-xchange;v=b3;q=0.7
+Accept-Encoding: gzip, deflate, br
+Accept-Language: de-DE,de;q=0.9,en-US;q=0.8,en;q=0.7
+Connection: close
+Content-Type: application/json
+Content-Length: 47
+
+{
+"username":"admin",
+"password":"admin"
+}
+
+```
+
 </details>
 
 ---
