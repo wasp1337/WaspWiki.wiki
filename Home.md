@@ -27,5 +27,8 @@
 [* FuzzyLand Writeups](https://github.com/wasp1337/WaspWiki/wiki/fuzz%E2%80%90writeups)
 
 
+---
+
+[* Contributor Guidelines](https://github.com/wasp1337/WaspWiki/wiki/contributor%E2%80%90guidelines)
 
 
