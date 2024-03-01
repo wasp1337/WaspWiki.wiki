@@ -307,10 +307,56 @@ In Burp Suite Browser visit website. Send the GET request to the repeater and ch
 ---
 
 ### Web 11 CSRF token
+The CSRF token is a system used to prevent the execution of Cross-Site Request Forgery attacks. The attack would consist of tricking a user of a web service into clicking on a link or a form submit button included in an e-mail or on a site controlled by the attacker, targeting a 'dangerous' resource of the target service (e.g. a resource whose request represents an account deletion command). The session cookie mechanism, which can only be obtained with a username and password unknown to the attacker, prevents the attacker from personally performing the 'dangerous' operation by impersonating the user, but if the user is tricked into clicking the malicious link on a machine previously logged in to the target service, the cookie containing the session token will be automatically attached to the request made, validating it, without the attacker needing to steal it or reproduce a forged one.
+
+The CSRF token prevents this type of attack because it is not automatically sent by the browser as is the case with normal cookies. It is, however, stored on the client machine in a storage that is accessible only to the resources associated with the relevant service (and therefore out of the attacker's control), but must be explicitly attached to HTTP requests in the form of, for instance, a GET parameter, or within the body of a POST request, when these are executed. This makes it impossible to lead the user to generate a dangerous request with a simple click, because in order to generate a dangerous link, the attacker would be forced to know the token. To complicate matters further, CSRF tokens are typically disposable, and with each successfully completed operation the client receives a new randomly generated one. The new token is usually added to the body of the returned resource.
+
+In this challenge, the flag is divided into four pieces, accessible via the resource http://web-11.challs.olicyber.it/flag_piece according to the index parameter. To access them, it is necessary to have previously sent a login POST request to the http://web-11.challs.olicyber.it/login resource, with a JSON body containing "username": "admin" and "password": "admin", and to have received a session cookie in return. In addition to the session token in the cookie, the login resource will also return a CSRF token in the response body (also JSON). With each successfully executed request, the client will receive a new token to use for the next one.
+
+We recommend using a Session object to handle the session cookie, and the response objects json method to decode the body automatically.
 
 <details>
 <summary>SOLUTION (by wasp1337)</summary>
 
+```
+POST /login HTTP/1.1
+Host: web-11.challs.olicyber.it
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.6167.160 Safari/537.36
+Accept: text/html,application/json,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Accept-Encoding: gzip, deflate, br
+Accept-Language: de-DE,de;q=0.9,en-US;q=0.8,en;q=0.7
+Connection: close
+Content-Type: application/json
+Content-Length: 47
+
+{
+"username":"admin",
+"password":"admin"
+}
+```
+This gives you a session cookie and a CSRF token. 
+
+```
+POST /login HTTP/1.1
+Host: web-11.challs.olicyber.it
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.6167.160 Safari/537.36
+Accept: text/html,application/json,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Accept-Encoding: gzip, deflate, br
+Accept-Language: de-DE,de;q=0.9,en-US;q=0.8,en;q=0.7
+Connection: close
+Content-Type: application/json
+Content-Length: 77
+Cookie: session=20021869-37d7-4ddc-81b6-3034c62c716f
+
+{
+"username":"admin",
+"password":"admin",
+ "csrf": "6372adabcbe12734"
+}
+```
+This works, but sending it as a GET request to /flag_piece fails with "Unauthorized. Bad CSRF token." --> TBD
 </details>
 
 ---
