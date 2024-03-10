@@ -12,7 +12,8 @@ Translated from Italian language
 ## Misc
 
 ### 06 Espressione Regolare
-`$flag = "/^flag\{[\D]{2}[0][a-z][^0-9][L][\w]{4}[^a-pr-z]{3}[^\d]{2}[\d][b]\}$/"`
+`flag = /^flag\{[\D]{2}[0][a-z][^0-9][L][\w]{4}[^a-pr-z]{3}[^\d]{2}[\d][b]\}$/`
+[regex101](https://regex101.com/)
 
 <details>
 <summary>SOLUTION 1 (by wasp1337)</summary> 
@@ -24,6 +25,7 @@ GoTo https://regex101.com/ --> use hints and debugger --> Flag
 In PowerShell ISE: 
 
 ```
+# maybe not the most elegant solution, but it works ;)
 $D="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ".ToCharArray()
 $az="abcdefghijklmnopqrstuvwxyz".ToCharArray()
 $w="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789".ToCharArray()
