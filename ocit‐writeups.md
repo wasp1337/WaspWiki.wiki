@@ -13,7 +13,7 @@ Translated from Italian language
 
 ### 06 Espressione Regolare
 `flag = /^flag\{[\D]{2}[0][a-z][^0-9][L][\w]{4}[^a-pr-z]{3}[^\d]{2}[\d][b]\}$/`
-[regex101](https://regex101.com/)
+<br>[regex101](https://regex101.com/)
 
 <details>
 <summary>SOLUTION 1 (by wasp1337)</summary> 
