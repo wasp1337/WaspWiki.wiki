@@ -9,6 +9,64 @@
 Translated from Italian language
 
 # Introduction 
+## Misc
+
+### 06 Espressione Regolare
+`$flag = "/^flag\{[\D]{2}[0][a-z][^0-9][L][\w]{4}[^a-pr-z]{3}[^\d]{2}[\d][b]\}$/"`
+
+<details>
+<summary>SOLUTION 1 (by wasp1337)</summary> 
+GoTo https://regex101.com/ --> use hints and debugger --> Flag
+</details>
+
+<details>
+<summary>SOLUTION 2 (by wasp1337)</summary> 
+In PowerShell ISE: 
+
+```
+$D="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ".ToCharArray()
+$az="abcdefghijklmnopqrstuvwxyz".ToCharArray()
+$w="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789".ToCharArray()
+$num=@(0,1,2,3,4,5,6,7,8,9)
+$praz="ppp"
+$fl="flag{"
+$end="b}"
+$int0=0
+$charL="L"
+
+foreach($varD in $D){
+$concatString = "$fl$varD"
+    foreach($var2D in $D){
+        foreach($varaz in $az){
+            foreach($varnum in $D){
+
+            foreach($vw1 in $w){
+            foreach($vw2 in $w){
+            foreach($vw3 in $w){
+            foreach($vw4 in $w){
+
+            foreach($vn1 in $D){
+            foreach($vn2 in $D){
+            foreach($vn3 in $num){
+
+    $concatString2="$concatString$var2D$int0$varaz$varnum$charL$vw1$vw2$vw3$vw4$praz$vn1$vn2$vn3$end"
+    Return $concatString2
+
+            }}}
+
+            }}}}
+
+            }
+        }
+    }
+}
+```
+
+--> Flag
+</details>
+
+---
+
 ## Network Security (Wireshark)
 
 ### 01 pcap
