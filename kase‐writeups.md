@@ -8,7 +8,7 @@
 ```
 ##### Walkthrough by WASP1337 aka CyberWasp
 
-# SCP: Insurgency 
+# SCP: Insurgency Walkthrough
 ## CAUTION! Contains spoilers!
 ![c2ef42872466-SCP Insurgency Panels(3)](https://github.com/user-attachments/assets/36d5e7fe-394e-45ef-928f-8b3aeaeef6f5)
 
@@ -35,4 +35,20 @@ Finally, you need to know which position can access P0E-AE7-1? You can find this
 <summary>Spoiler Alert! See the solution</summary> 
 Open the section "Updated Site-AE7 Dossier", under the heading “Facilities” you will find the answer.
 A: Alternate Researcher
+</details>
+
+You are given flight-data.kml and your task is to find out how to open or read it to get the last town they flew over. 
+
+KML (Keyhole Markup Language) is a file format used to display geographic data in an Earth browser such as Google Earth and Google Maps. You need to create your own map with Google Maps:
++ Call up the Google website "MyMaps" in your browser.
++ Click on "Create new map" at the top left and then on "Create".
++ Give the new map a name.
++ Click on "Import" and upload the kml file.
+
+<details>
+<summary>Spoiler Alert! See the solution</summary> 
+Now the map shows the flight route from Vancouver to Saskatoon. Zoom in to see the last city they flew over.
+A: Edzell
+<br><image src="https://github.com/user-attachments/assets/2ad86da7-1188-4ba2-b76c-ebca8e2a6339">
+
 </details>
