@@ -16,6 +16,7 @@ Download the logo and paste it into Google Images or Google Lens to search by im
 
 <details>
 <summary><strong>Spoiler Alert! See the solution</strong></summary> 
+
 A: Chaos Insurgency
 </details>
 <br>
@@ -23,7 +24,8 @@ A: Chaos Insurgency
 Next, you will receive the site name "SCP-5121". Use Google to find out where you can find more details.
 
 <details>
-<summary><strong>Spoiler Alert! See the solution</strong></summary>  
+<summary><strong>Spoiler Alert! See the solution</strong></summary> 
+ 
 Your search leads to the website of the SCP Foundation: <a href="https://scp-wiki.wikidot.com/scp-5121" target="_blank">https://scp-wiki.wikidot.com/scp-5121</a><br>
 <image src="https://github.com/user-attachments/assets/bc24709d-6a1f-4e8f-8a42-eb0b5622c345"><br>
 A: containment class = EUCLID
@@ -35,6 +37,7 @@ A: risk class = CRITICAL
 Finally, you need to know which position can access P0E-AE7-1? You can find this info on the same page.
 <details>
 <summary><strong>Spoiler Alert! See the solution</strong></summary>  
+
 Open the section "Updated Site-AE7 Dossier", under the heading “Facilities” you will find the answer.
 A: Alternate Researcher
 </details>
@@ -49,7 +52,8 @@ KML (Keyhole Markup Language) is a file format used to display geographic data i
 + Click on "Import" and upload the kml file.
 
 <details>
-<summary><strong>Spoiler Alert! See the solution</strong></summary>  
+<summary><strong>Spoiler Alert! See the solution</strong></summary>
+  
 Now the map shows the flight route from Vancouver to Saskatoon. Zoom in to see the last city they flew over.
 A: Edzell
 <br><image src="https://github.com/user-attachments/assets/2ad86da7-1188-4ba2-b76c-ebca8e2a6339">
@@ -62,6 +66,7 @@ To find make and model of the car, you can use Google reverse image search as be
 
 <details>
 <summary><strong>Spoiler Alert! See the solution</strong></summary> 
+
 Make sure you don't use abbreviations in your answer.
 A: Volkswagen Tiguan
 </details>
@@ -80,6 +85,7 @@ Use Google to search for "HO192854".
 
 <details>
 <summary><strong>Spoiler Alert! See the solution</strong></summary> 
+
 Apparently this is a hotel ID from hotels.com:
 <br>
 <image src="https://github.com/user-attachments/assets/58e73136-1594-47e4-b552-42e94940c90c">
@@ -92,9 +98,37 @@ The next task is a bit tricky and you have to look very carefully. You need to f
 
 <details>
 <summary><strong>Spoiler Alert! See the solution</strong></summary> 
+
 If you don't see the police car immediately because it is hidden behind a pillar, you can spot it in the reflection in the window on the right. it is parked next to the yellow cab. Use Street View to get closer, then you can also read the unit number on the door.
+
 A: 133
 </details>
 <br>
 
+![image](https://github.com/user-attachments/assets/28476441-a96f-4842-86ff-b8d61fb64be3)
+
+Now decode the message: GC3P4R2
+
+GC3P4R2 is a geocache code that is used to identify a specific geocache on the geocaching website. Geocaching is an outdoor activity in which participants search for hidden containers, called geocaches, using GPS devices or smartphones. Each geocache has a unique code that makes it easier to find and log.
+
+I used the Geocaching App on my phone to find the name of the drop off location. 
+
+<details>
+<summary><strong>Spoiler Alert! See the solution</strong></summary> 
+
+A: Southern Rockies GeoCache, SRA-13
+</details>
+<br>
+
+The coordinates are also listed in the app.
+
+<details>
+<summary><strong>Spoiler Alert! See the solution</strong></summary> 
+
+Degrees, minutes, seconds: N 051° 32,327' W 115° 10,685'
+But you have to convert them to decimal degrees: [https://de.planetcalc.com/1129/](https://de.planetcalc.com/1129/) 
+
+A: 51.538783, -115.178083
+</details>
+<br>
 
