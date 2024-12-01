@@ -15,14 +15,15 @@
 Download the logo and paste it into Google Images or Google Lens to search by image. There are many search results that give you the name of the agency.
 
 <details>
-<summary><strong style="color:red;">Spoiler Alert! See the solution</strong></summary> 
+<summary><strong>Spoiler Alert! See the solution</strong></summary> 
 A: Chaos Insurgency
 </details>
+
 
 Next, you will receive the site name "SCP-5121". Use Google to find out where you can find more details.
 
 <details>
-<summary>Spoiler Alert! See the solution</summary> 
+<summary><strong>Spoiler Alert! See the solution</strong></summary>  
 Your search leads to the website of the SCP Foundation: <a href="https://scp-wiki.wikidot.com/scp-5121" target="_blank">https://scp-wiki.wikidot.com/scp-5121</a><br>
 <image src="https://github.com/user-attachments/assets/bc24709d-6a1f-4e8f-8a42-eb0b5622c345"><br>
 A: containment class = EUCLID
@@ -30,12 +31,14 @@ A: disruption class = DARK
 A: risk class = CRITICAL
 </details>
 
+
 Finally, you need to know which position can access P0E-AE7-1? You can find this info on the same page.
 <details>
-<summary>Spoiler Alert! See the solution</summary> 
+<summary><strong>Spoiler Alert! See the solution</strong></summary>  
 Open the section "Updated Site-AE7 Dossier", under the heading “Facilities” you will find the answer.
 A: Alternate Researcher
 </details>
+
 
 You are given flight-data.kml and your task is to find out how to open or read it to get the last town they flew over. 
 
@@ -46,9 +49,9 @@ KML (Keyhole Markup Language) is a file format used to display geographic data i
 + Click on "Import" and upload the kml file.
 
 <details>
-<summary>Spoiler Alert! See the solution</summary> 
+<summary><strong>Spoiler Alert! See the solution</strong></summary>  
 Now the map shows the flight route from Vancouver to Saskatoon. Zoom in to see the last city they flew over.
 A: Edzell
 <br><image src="https://github.com/user-attachments/assets/2ad86da7-1188-4ba2-b76c-ebca8e2a6339">
-
 </details>
+
