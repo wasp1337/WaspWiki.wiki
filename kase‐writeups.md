@@ -30,7 +30,7 @@ A: containment class = EUCLID
 A: disruption class = DARK
 A: risk class = CRITICAL
 </details>
-
+<br>
 
 Finally, you need to know which position can access P0E-AE7-1? You can find this info on the same page.
 <details>
@@ -38,7 +38,7 @@ Finally, you need to know which position can access P0E-AE7-1? You can find this
 Open the section "Updated Site-AE7 Dossier", under the heading “Facilities” you will find the answer.
 A: Alternate Researcher
 </details>
-
+<br>
 
 You are given flight-data.kml and your task is to find out how to open or read it to get the last town they flew over. 
 
@@ -54,4 +54,6 @@ Now the map shows the flight route from Vancouver to Saskatoon. Zoom in to see t
 A: Edzell
 <br><image src="https://github.com/user-attachments/assets/2ad86da7-1188-4ba2-b76c-ebca8e2a6339">
 </details>
+<br>
+
 
