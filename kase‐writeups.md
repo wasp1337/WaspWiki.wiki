@@ -56,4 +56,14 @@ A: Edzell
 </details>
 <br>
 
+![image](https://github.com/user-attachments/assets/c2396179-6496-4d89-ab63-2d659af10e7c)
+
+To find make and model of the car, you can use Google reverse image search as before or you can ask any artificial intelligence you like.
+
+<details>
+<summary><strong>Spoiler Alert! See the solution</strong></summary> 
+Make sure you don't use abbreviations in your answer.
+A: Volkswagen Tiguan
+</details>
+<br>
 
