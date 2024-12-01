@@ -24,8 +24,8 @@ Next, you will receive the code SCP-5121. Use Google to find out what this code 
 
 <details>
 <summary>Spoiler Alert! See the solution</summary> 
-Your search leads to the website of the SCP Foundation: [https://scp-wiki.wikidot.com/scp-5121](https://scp-wiki.wikidot.com/scp-5121) 
-![image](https://github.com/user-attachments/assets/bc24709d-6a1f-4e8f-8a42-eb0b5622c345)
+Your search leads to the website of the SCP Foundation: <a href="https://scp-wiki.wikidot.com/scp-5121" target="_blank">https://scp-wiki.wikidot.com/scp-5121</a> 
+<image src="https://github.com/user-attachments/assets/bc24709d-6a1f-4e8f-8a42-eb0b5622c345">
 A: EUCLID
 </details>
 
