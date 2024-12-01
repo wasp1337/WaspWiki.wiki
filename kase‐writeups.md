@@ -18,3 +18,14 @@ Download the logo and paste it into Google Images or Google Lens to search by im
 <summary>Spoiler Alert! See the solution</summary> 
 A: Chaos Insurgency
 </details>
+
+![image](https://github.com/user-attachments/assets/7c460d5d-e858-4e7f-8dfa-d1e6c47b4081)
+Next, you will receive the code SCP-5121. Use Google to find out what this code is and where you can find more details. You are looking for the containment class it holds.
+
+<details>
+<summary>Spoiler Alert! See the solution</summary> 
+Your search leads to the website of the SCP Foundation: [https://scp-wiki.wikidot.com/scp-5121](https://scp-wiki.wikidot.com/scp-5121) 
+![image](https://github.com/user-attachments/assets/bc24709d-6a1f-4e8f-8a42-eb0b5622c345)
+A: EUCLID
+</details>
+
