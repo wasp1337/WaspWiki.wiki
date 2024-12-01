@@ -19,8 +19,7 @@ Download the logo and paste it into Google Images or Google Lens to search by im
 A: Chaos Insurgency
 </details>
 
-![image](https://github.com/user-attachments/assets/7c460d5d-e858-4e7f-8dfa-d1e6c47b4081)
-Next, you will receive the code SCP-5121. Use Google to find out what this code is and where you can find more details.
+Next, you will receive the site name "SCP-5121". Use Google to find out where you can find more details.
 
 <details>
 <summary>Spoiler Alert! See the solution</summary> 
