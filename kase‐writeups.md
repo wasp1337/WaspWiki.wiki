@@ -15,7 +15,7 @@
 Download the logo and paste it into Google Images or Google Lens to search by image. There are many search results that give you the name of the agency.
 
 <details>
-<summary>Spoiler Alert! See the solution</summary> 
+<summary><strong style="color:red;">Spoiler Alert! See the solution</strong></summary> 
 A: Chaos Insurgency
 </details>
 
