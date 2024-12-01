@@ -26,6 +26,7 @@
 
 [* FuzzyLand Writeups](https://github.com/wasp1337/WaspWiki/wiki/fuzz%E2%80%90writeups)
 
+[* KASE Scenarios Writeups](https://github.com/wasp1337/WaspWiki/wiki/kase%E2%80%90writeups)
 
 ---
 
