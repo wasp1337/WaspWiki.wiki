@@ -73,7 +73,7 @@ A: Volkswagen Tiguan
 </details>
 <br>
 
-Next you should analyze an audio recording. You can also use the transcript: "Heading to Hotel Oscar 192854 ASAP. Awaiting further instructions on arrival."
+Next you will analyze an audio recording. You can also use the transcript: "Heading to Hotel Oscar 192854 ASAP. Awaiting further instructions on arrival."
 
 "Hotel Oscar 192854 ASAP" sounds like a phonetic alphabet code, often used in aviation, military, and emergency services to clearly communicate letters and numbers. Here's the breakdown:
 
