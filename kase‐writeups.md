@@ -71,10 +71,10 @@ Next you should analyze an audio recording. You can also use the transcript: "He
 
 "Hotel Oscar 192854 ASAP" sounds like a phonetic alphabet code, often used in aviation, military, and emergency services to clearly communicate letters and numbers. Here's the breakdown:
 
-Hotel = H
-Oscar = O
-192854 = 192854
-ASAP = As Soon As Possible
++ Hotel = H
++ Oscar = O
++ 192854 = 192854
++ ASAP = As Soon As Possible
 
 Use Google to search for "HO192854".
 
@@ -87,4 +87,14 @@ Apparently this is a hotel ID from hotels.com:
 A: Super 8 by Wyndham Macleod Trail Calgary
 </details>
 <br>
+
+The next task is a bit tricky and you have to look very carefully. You need to find the number of the unit where the police car is parked. Find the location in Google maps and use Street View to find the police car. 
+
+<details>
+<summary><strong>Spoiler Alert! See the solution</strong></summary> 
+If you don't see the police car immediately because it is hidden behind a pillar, you can spot it in the reflection in the window on the right. it is parked next to the yellow cab. Use Street View to get closer, then you can also read the unit number on the door.
+A: 133
+</details>
+<br>
+
 
