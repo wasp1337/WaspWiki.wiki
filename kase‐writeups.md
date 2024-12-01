@@ -67,3 +67,24 @@ A: Volkswagen Tiguan
 </details>
 <br>
 
+Next you should analyze an audio recording. You can also use the transcript: "Heading to Hotel Oscar 192854 ASAP. Awaiting further instructions on arrival."
+
+"Hotel Oscar 192854 ASAP" sounds like a phonetic alphabet code, often used in aviation, military, and emergency services to clearly communicate letters and numbers. Here's the breakdown:
+
+Hotel = H
+Oscar = O
+192854 = 192854
+ASAP = As Soon As Possible
+
+Use Google to search for "HO192854".
+
+<details>
+<summary><strong>Spoiler Alert! See the solution</strong></summary> 
+Apparently this is a hotel ID from hotels.com:
+<br>
+<image src="https://github.com/user-attachments/assets/58e73136-1594-47e4-b552-42e94940c90c">
+
+A: Super 8 by Wyndham Macleod Trail Calgary
+</details>
+<br>
+
