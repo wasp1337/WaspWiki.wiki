@@ -6,7 +6,7 @@
 ██║  ██╗██║  ██║███████║███████╗    ███████║╚██████╗███████╗██║ ╚████║██║  ██║██║  ██║██║╚██████╔╝███████║
 ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝    ╚══════╝ ╚═════╝╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝ ╚═════╝ ╚══════╝
 ```
-### Walkthrough by WASP1337 aka CyberWasp
+##### Walkthrough by WASP1337 aka CyberWasp
 
 # SCP: Insurgency Walkthrough
 ## CAUTION! Contains spoilers!
