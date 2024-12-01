@@ -22,7 +22,7 @@
 
 [* TryHackMe Writeups](https://github.com/wasp1337/WaspWiki/wiki/thm%E2%80%90writeups)
 
-[* Cyber-JR Writeups](https://github.com/wasp1337/WaspWiki/wiki/cjr%E2%80%90writeups)
+<!--- [* Cyber-JR Writeups](https://github.com/wasp1337/WaspWiki/wiki/cjr%E2%80%90writeups) --->
 
 [* FuzzyLand Writeups](https://github.com/wasp1337/WaspWiki/wiki/fuzz%E2%80%90writeups)
 
