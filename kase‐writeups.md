@@ -125,7 +125,7 @@ A: Southern Rockies GeoCache, SRA-13
 </details>
 <br>
 
-The coordinates are also listed in the app.
+The coordinates are also listed in the app and on the website (login required).
 
 <details>
 <summary><strong>Spoiler Alert! See the solution</strong></summary> 
