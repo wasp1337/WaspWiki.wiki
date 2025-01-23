@@ -115,8 +115,8 @@ GC3P4R2 is a geocache code that is used to identify a specific geocache on the g
 I used the Geocaching App on my phone to find the name of the drop off location. 
 
 Another way is to enter the GC code into the geocaching search on [www.geocaching.com](https://www.geocaching.com), or type one of two URLs in your browser:
-[https://www.geocaching.com/geocache/GC3P4R2](https://www.geocaching.com/geocache/GC3P4R2)
-[http://coord.info/GC3P4R2](http://coord.info/GC3P4R2)
+* [https://www.geocaching.com/geocache/GC3P4R2](https://www.geocaching.com/geocache/GC3P4R2)
+* [http://coord.info/GC3P4R2](http://coord.info/GC3P4R2)
 
 <details>
 <summary><strong>Spoiler Alert! See the solution</strong></summary> 
