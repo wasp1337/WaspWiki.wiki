@@ -86,10 +86,5 @@ with socket.create_connection(('10.10.93.125', 1500)) as sock:
 print("Antwort:", response.decode(errors='ignore'))
 ```
 
-<details>
-<summary><strong>Spoiler Alert! See the solution</strong></summary> 
-
-![image](https://github.com/user-attachments/assets/a6b128e3-2e17-4a6e-b7f6-01fd5d9edc91)
-</details>
-<br>
+--> python3 send_kill.py --> FLAG
 
