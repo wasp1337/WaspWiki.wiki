@@ -1,8 +1,6 @@
+# [TryHackMe Industrial Intrusion CTF](https://tryhackme.com/room/industrial-intrusion)
 # Task 21 CRC me, if you can
 Walkthrough by WASP1337 aka CyberWasp
-
-
-**CAUTION! CONTAINS SPOILERS!**
 
 Three months after the Virelia Water Control Facility was “remediated,” flickering sensors and phantom alerts persist. A covert second-stage implant still lurks, waiting for its kill switch. As a hired red-team specialist for Black Echo, your mission is to **forge **a legitimate control frame that **disables **the implant before the real attacker flips it on.
 
