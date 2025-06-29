@@ -10,7 +10,7 @@ Start the VM attached to this task and use Netcat to interact with the CRC-Oracl
 **Port 1501** – CRC-Oracle: Send any payload (except the kill switch) and get back the exact framed packet: nc 10.10.93.125 1501
 **Port 1500** – Control: Send a fully framed packet; get FAIL or the flag on success: nc 10.10.93.125 1500
 
-You can download the challenge files from http://10.10.93.125 /files.zip, which contains:
+You can download the challenge files, which contains:
 * gateway_proto.py – CRC-32 stub
 * open_frame.bin – example “OPEN” frame
 * kill_switch.bin – raw bytes of the shutdown command
