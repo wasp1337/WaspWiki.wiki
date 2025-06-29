@@ -1,4 +1,4 @@
-# CRC me, if you can
+# Task 21 CRC me, if you can
 
 Three months after the Virelia Water Control Facility was “remediated,” flickering sensors and phantom alerts persist. A covert second-stage implant still lurks, waiting for its kill switch. As a hired red-team specialist for Black Echo, your mission is to **forge **a legitimate control frame that **disables **the implant before the real attacker flips it on.
 
