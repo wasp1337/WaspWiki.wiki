@@ -1,4 +1,8 @@
 # Task 21 CRC me, if you can
+Walkthrough by WASP1337 aka CyberWasp
+
+
+CAUTION! CONTAINS SPOILERS!
 
 Three months after the Virelia Water Control Facility was “remediated,” flickering sensors and phantom alerts persist. A covert second-stage implant still lurks, waiting for its kill switch. As a hired red-team specialist for Black Echo, your mission is to **forge **a legitimate control frame that **disables **the implant before the real attacker flips it on.
 
@@ -84,4 +88,10 @@ with socket.create_connection(('10.10.93.125', 1500)) as sock:
 print("Antwort:", response.decode(errors='ignore'))
 ```
 
+<details>
+<summary><strong>Spoiler Alert! See the solution</strong></summary> 
+
 ![image](https://github.com/user-attachments/assets/a6b128e3-2e17-4a6e-b7f6-01fd5d9edc91)
+</details>
+<br>
+
