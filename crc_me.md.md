@@ -7,49 +7,51 @@ Port 1501 – CRC-Oracle: Send any payload (except the kill switch) and get back
 Port 1500 – Control: Send a fully framed packet; get FAIL or the flag on success: nc 10.10.93.125 1500
 
 You can download the challenge files from http://10.10.93.125 /files.zip, which contains:
-•	gateway_proto.py – CRC-32 stub
-•	open_frame.bin – example “OPEN” frame
-•	kill_switch.bin – raw bytes of the shutdown command
+* gateway_proto.py – CRC-32 stub
+* open_frame.bin – example “OPEN” frame
+* kill_switch.bin – raw bytes of the shutdown command
 
 ## gateway_proto.py
 
-`# /opt/ctf/crc_challenge/gateway_proto.py`
-`POLY        = 0x04C11DB7`
-`INIT        = 0xFFFFFFFF`
-`XOR_OUT     = 0xFFFFFFFF`
-`REFLECT_IN  = True`
-`REFLECT_OUT = True`
-`BLOCK_SIZE  = 16`
+```
+# /opt/ctf/crc_challenge/gateway_proto.py
+POLY        = 0x04C11DB7
+INIT        = 0xFFFFFFFF
+XOR_OUT     = 0xFFFFFFFF
+REFLECT_IN  = True
+REFLECT_OUT = True
+BLOCK_SIZE  = 16
 
-`def reflect8(b):`
-    `r = 0`
-    `for i in range(8):`
-        `if b & (1 << i):`
-            `r |= 1 << (7 - i)`
-    `return r`
+def reflect8(b):
+    r = 0
+    for i in range(8):
+        if b & (1 << i):
+            r |= 1 << (7 - i)
+    return r
 
-`def reflect32(x):`
-    `r = 0`
-    `for i in range(32):`
-        `if x & (1 << i):`
-            `r |= 1 << (31 - i)`
-    `return r`
+def reflect32(x):
+    r = 0
+    for i in range(32):
+        if x & (1 << i):
+            r |= 1 << (31 - i)
+    return r
 
-`def crc32(data: bytes) -> int:`
-    `crc = INIT`
-    `for b in data:`
-        `if REFLECT_IN:`
-            `b = reflect8(b)`
-        `crc ^= (b << 24)`
-        `for _ in range(8):`
-            `if crc & 0x80000000:`
-                `crc = (crc << 1) ^ POLY`
-            `else:`
-                `crc <<= 1`
-            `crc &= 0xFFFFFFFF`
-    `if REFLECT_OUT:`
-        `crc = reflect32(crc)`
-    `return crc ^ XOR_OUT`
+def crc32(data: bytes) -> int:
+    crc = INIT
+    for b in data:
+        if REFLECT_IN:
+            b = reflect8(b)
+        crc ^= (b << 24)
+        for _ in range(8):
+            if crc & 0x80000000:
+                crc = (crc << 1) ^ POLY
+            else:
+                crc <<= 1
+            crc &= 0xFFFFFFFF
+    if REFLECT_OUT:
+        crc = reflect32(crc)
+    return crc ^ XOR_OUT
+```
 
  
 ## send_kill.py:
