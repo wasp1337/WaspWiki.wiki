@@ -14,6 +14,11 @@ sublist3r -d virelia-water.it.com
 54484d7b5375357373737d.virelia-water.it.com 
 stage0.virelia-water.it.com
 ```
+
+## Firefox Console
+
 ![image](https://github.com/user-attachments/assets/f636ad60-4558-4578-b5fb-f13acf1d582a)
+
+## dig
 
 `dig txt uplink-fallback.virelia-water.it.com` finally gave me a Base64 string, which I used in Cyberchef to get the FLAG.
