@@ -2,6 +2,8 @@
 # Task 7 OSINT 3
 Walkthrough by WASP1337 aka CyberWasp
 
+After the initial breach, a single OT-Alert appeared in Virelia’s monthly digest—an otherwise unremarkable maintenance notice, mysteriously signed with PGP. Corporate auditors quietly removed the report days later, fearing it might be malicious. Your mission is to uncover more information about this mysterious signed PGP maintenance message.
+
 Google Search returned nothing, but GitHub Copilot:
 ![image](https://github.com/user-attachments/assets/518fc9e5-7fe3-4416-8004-33315771c7ba)
 
