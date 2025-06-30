@@ -18,6 +18,8 @@ So we have two encrypted packets - both use AES-GCM with the same 16-byte-nonce,
 
 AES-GCM is a mode of encryption that combines AES with a MAC for integrity. If the same nonce is used more than once, and two ciphertexts are known or partially known, an attacker can XOR the ciphertexts to cancel out the keystream and recover unknown plaintext.
 
+Let's use a python script:
+
 ```
 from Crypto.Cipher import AES
 from Crypto.Util import Counter
