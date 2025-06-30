@@ -21,9 +21,7 @@ AES-GCM is a mode of encryption that combines AES with a MAC for integrity. If t
 Let's use a python script:
 
 ```
-from Crypto.Cipher import AES
-from Crypto.Util import Counter
-import binascii
+from Crypto.Cipher import AES     # Import AES cipher module from PyCryptodome, which supports GCM
 
 # Load the files
 with open("/mnt/data/cipher1(1).bin", "rb") as f1, open("/mnt/data/cipher2(1).bin", "rb") as f2:
