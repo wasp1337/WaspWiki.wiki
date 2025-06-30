@@ -1,14 +1,17 @@
 ### [TryHackMe Industrial Intrusion CTF](https://tryhackme.com/room/industrial-intrusion):
-# Task 6 OSINT 2
+# Task 7 OSINT 3
 Walkthrough by WASP1337 aka CyberWasp
 
 Google Search returned nothing, but GitHub Copilot:
- 
-Github: https://github.com/virelia-water 
- 
-https://github.com/virelia-water/compliance/blob/main/mail-archives/ot-alerts/2025-06.html
- 
+![image](https://github.com/user-attachments/assets/518fc9e5-7fe3-4416-8004-33315771c7ba)
 
+Github: https://github.com/virelia-water 
+![image](https://github.com/user-attachments/assets/ed9b5288-6a10-48bf-bca2-6e84a5a590fe)
+
+https://github.com/virelia-water/compliance/blob/main/mail-archives/ot-alerts/2025-06.html
+![image](https://github.com/user-attachments/assets/8880a6e3-9705-487f-8d39-c33a04ec6149)
+
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -58,22 +61,29 @@ Sh5H
   <footer>&copy; 2025 Virelia Water Control Facility</footer>
 </body>
 </html>
+```
 
-Nano sig.asc
-Insert signature
- 
- 
+Created a file called sig.asc and inserted the signature.
+![image](https://github.com/user-attachments/assets/e2cd0130-76bf-4270-b293-3fefb1af87f0)
+
+
+``` 
 gpg --list-packets sig.asc
 # off=0 ctb=89 tag=2 hlen=3 plen=336
 :signature packet: algo 1, keyid A4F0FEB084A311E5
         version 4, created 1750682692, md5len 0, sigclass 0x01
         digest algo 10, begin of digest 92 14
-        hashed subpkt 33 len 21 (issuer fpr v4 88DEDE7B730513BD5EDD6D9FA4F0FEB084A311E5)
+        hashed subpkt 33 len 21 (issuer fpr v4 REDACTED)
         hashed subpkt 2 len 4 (sig created 2025-06-23)
         hashed subpkt 28 len 27 (signer's user ID)
         subpkt 16 len 8 (issuer key ID A4F0FEB084A311E5)
         data: [2048 bits]
-
+```
  
-gpg --keyserver hkps://keyserver.ubuntu.com --recv-keys 88DEDE7B730513BD5EDD6D9FA4F0FEB084A311E5
+gpg --keyserver hkps://keyserver.ubuntu.com --recv-keys REDACTED
+
+The output gives you the FLAG.
+
+
+
 
