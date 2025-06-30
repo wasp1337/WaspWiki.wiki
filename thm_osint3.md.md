@@ -5,12 +5,15 @@ Walkthrough by WASP1337 aka CyberWasp
 After the initial breach, a single OT-Alert appeared in Virelia’s monthly digest—an otherwise unremarkable maintenance notice, mysteriously signed with PGP. Corporate auditors quietly removed the report days later, fearing it might be malicious. Your mission is to uncover more information about this mysterious signed PGP maintenance message.
 
 Google Search returned nothing, but finally I found in GitHub Copilot:
+
 ![image](https://github.com/user-attachments/assets/518fc9e5-7fe3-4416-8004-33315771c7ba)
 
 Github: https://github.com/virelia-water 
+
 ![image](https://github.com/user-attachments/assets/ed9b5288-6a10-48bf-bca2-6e84a5a590fe)
 
 https://github.com/virelia-water/compliance/blob/main/mail-archives/ot-alerts/2025-06.html
+
 ![image](https://github.com/user-attachments/assets/8880a6e3-9705-487f-8d39-c33a04ec6149)
 
 ```
